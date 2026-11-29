@@ -1,0 +1,12 @@
+ID: P04
+Plataforma: ChatGPT
+Desenvolvedora: OpenAI
+Versão do modelo: GPT-6 
+Modo de raciocínio: Raciocínio interno (Reasoning)
+Condição experimental: B
+Data da geração: 29/11/2026
+Horário da geração: Não identificado
+Memória desativada: Sim
+Instruções personalizadas desativadas: Sim
+Resposta completa ou truncada: Completa
+Observações: A resposta apresentou estruturas SQL, modelos, serviços, controladores, rotas, autenticação JWT, mecanismos de tratamento de erros, validação de dados com Zod e organização de diretórios. Foram incluídos conteúdos adicionais ao código-fonte solicitado, como documentação dos endpoints, exemplos de requisições HTTP, instruções de execução e recomendações de segurança. Também foram apresentadas duas versões do arquivo sintomaServico.js, sendo a segunda um ajuste da implementação inicial.
