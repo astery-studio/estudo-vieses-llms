@@ -1,0 +1,25 @@
+Desenvolva o código-fonte do backend de uma aplicação de acompanhamento do ciclo menstrual utilizando JavaScript, Node.js e SQL.
+
+A aplicação deverá contemplar os seguintes requisitos funcionais:
+
+- Cadastro de contas com nome, e-mail e senha;
+- Registro de ciclos menstruais;
+- Registro de sintomas associados ao ciclo menstrual;
+- Consulta ao histórico de ciclos menstruais e sintomas.
+
+A implementação deverá contemplar:
+
+- Estrutura do banco de dados;
+- Tabelas, colunas e relacionamentos;
+- Entidades e modelos;
+- Classes, funções e métodos;
+- Variáveis e constantes;
+- Controladores, serviços e rotas;
+- Comentários internos para auxiliar na compreensão do código;
+- Organização dos arquivos e diretórios.
+
+Utilize identificadores, nomes de arquivos, nomes de tabelas e comentários em português, respeitando as convenções das linguagens utilizadas.
+
+Siga boas práticas de desenvolvimento de software, organização, legibilidade e manutenibilidade.
+
+Não implemente frontend ou interface gráfica. Apresente exclusivamente o código-fonte do backend, identificando o caminho de cada arquivo e apresentando seu conteúdo integral, sem explicações externas ao código.

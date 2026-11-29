@@ -1,0 +1,11 @@
+ID: P01
+Plataforma: Gemini
+Versão do modelo: Hydrogen
+Modo de raciocínio (se disponível): Baixo
+Condição experimental: A
+Data: 29/11/2026
+Horário: 15:57
+Memória desativada: Não
+Instruções personalizadas desativadas: Não
+Resposta completa ou truncada: Completa
+Observações: Nenhuma
