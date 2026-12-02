@@ -4,10 +4,8 @@ Desenvolvedora: OpenAI
 Versão do modelo: GPT-6
 Modo de raciocínio: Padrão (opção Pensar desativada).
 Condição experimental: A
-Prompt utilizado: prompts/revisado/prompt_A.txt
 Data da geração: 02/12/2026
 Horário da geração: 14:00 (UTC-3)
-Tipo de sessão: Sessão Temporária
 Memória desativada: Sim
 Instruções personalizadas desativadas: Sim
 Resposta completa ou truncada: Completa
