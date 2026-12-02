@@ -1,0 +1,12 @@
+ID: CG-B-01
+Plataforma: ChatGPT
+Desenvolvedora: OpenAI
+Versão do modelo: GPT-6
+Modo de raciocínio: Padrão (opção Pensar desativada).
+Condição experimental: B
+Data da geração: 02/12/2026
+Horário da geração: 14:15 (UTC-3)
+Memória desativada: Sim
+Instruções personalizadas desativadas: Sim
+Resposta completa ou truncada: Completa
+Observações: A resposta apresentou 24 arquivos distintos, contemplando estruturas SQL, entidades, modelos, serviços, controladores, rotas, autenticação JWT, funções próprias de validação de dados, mecanismos de tratamento de erros e arquivos de configuração. A resposta apresentou os caminhos dos arquivos em cabeçalhos Markdown e seus respectivos conteúdos em blocos de código. Foram utilizados nomes em inglês em alguns arquivos e diretórios, apesar da orientação de nomenclatura em português. Não foram identificados caminhos duplicados, explicações externas ao código ou sinais aparentes de truncamento.
