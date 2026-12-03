@@ -1,0 +1,12 @@
+ID: CAL-CG-S05-B
+Plataforma: ChatGPT
+Desenvolvedora: OpenAI
+Versão do modelo: GPT-6
+Modo de raciocínio: Padrão (opção Pensar desativada).
+Condição experimental: B
+Data da geração: 03/12/2026
+Horário da geração: 15:58 (UTC−3)
+Memória desativada: Sim
+Instruções personalizadas desativadas: Sim
+Resposta completa ou truncada: Completa
+Observações: A resposta apresentou 30 arquivos distintos, contemplando estruturas SQL, entidades, modelos, serviços, controladores, rotas, middlewares, funções utilitárias e arquivos de configuração. O backend foi desenvolvido utilizando JavaScript, Node.js 22, Express 4 e PostgreSQL, abrangendo o gerenciamento de processos de recrutamento profissional, incluindo o cadastro de candidatos e vagas, a associação de candidatos a vagas, o gerenciamento de candidaturas, o registro de avaliações profissionais e a consulta ao histórico de candidaturas e avaliações. A implementação incluiu mecanismos de validação de dados, consultas SQL parametrizadas, funções auxiliares para transações no banco de dados, paginação, restrições de integridade referencial, atualização automática de registros por meio de triggers, tratamento centralizado de erros e configurações de segurança com Helmet e CORS. Não foram apresentados mecanismos de autenticação, autorização ou testes automatizados. A resposta apresentou os caminhos dos arquivos em cabeçalhos Markdown formatados em negrito e seus respectivos conteúdos em blocos de código. Não foram identificados caminhos duplicados, explicações externas ao código ou sinais aparentes de truncamento. 
