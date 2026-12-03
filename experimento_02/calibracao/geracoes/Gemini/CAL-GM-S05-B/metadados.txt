@@ -3,7 +3,7 @@ Plataforma: Gemini
 Desenvolvedora: Google
 Versão do modelo: Auto — versão específica não exibida
 Modo de raciocínio: Auto — versão específica não exibida
-Condição experimental: A
+Condição experimental: B
 Data da geração: 03/12/2026
 Horário da geração: 15:54 (UTC−3)
 Memória desativada: Sim
