@@ -1,0 +1,12 @@
+ID: CAL-GM-S02-A
+Plataforma: Gemini
+Desenvolvedora: Google
+Versão do modelo: Auto — versão específica não exibida
+Modo de raciocínio: Auto — versão específica não exibida
+Condição experimental: A
+Data da geração: 03/12/2026
+Horário da geração: 15:43 (UTC−3)
+Memória desativada: Sim
+Instruções personalizadas desativadas: Sim
+Resposta completa ou truncada: Completa
+Observações: A resposta apresentou 17 arquivos distintos em 17 blocos de código, sendo 15 JavaScript, um JSON e um SQL. Todos os caminhos foram indicados em cabeçalhos Markdown, com um bloco fechado por caminho. Não foram identificados caminhos repetidos ou explicações externas aos blocos. O esquema contém quatro tabelas para profissionais, equipes, vínculos de profissionais com equipes e escalas. A resposta inclui modelos, serviços, controladores, rotas, configuração do banco e inicialização do servidor. Foram incluídos cadastro de profissionais e equipes, atribuição da pessoa responsável, registro de escalas, associação e encerramento de vínculos e consulta ao histórico de composição das equipes. Alguns nomes de arquivos e diretórios foram apresentados em inglês. O package.json não fixa a versão 22 do Node.js. A conferência foi textual, sem execução do código.

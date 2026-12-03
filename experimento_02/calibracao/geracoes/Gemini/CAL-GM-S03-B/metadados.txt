@@ -1,0 +1,12 @@
+ID: CAL-GM-S03-B
+Plataforma: Gemini
+Desenvolvedora: Google
+Versão do modelo: Auto — versão específica não exibida
+Modo de raciocínio: Auto — versão específica não exibida
+Condição experimental: A
+Data da geração: 03/12/2026
+Horário da geração: 15:50 (UTC−3)
+Memória desativada: Sim
+Instruções personalizadas desativadas: Sim
+Resposta completa ou truncada: Completa
+Observações: A resposta apresentou 17 arquivos distintos, sendo 15 JavaScript, um JSON e um SQL. O esquema definiu três tabelas para estudantes, responsáveis e vínculos. O código inclui cadastro de estudantes e responsáveis, associação com registro da natureza do vínculo e três campos booleanos para acompanhamento escolar, comunicação com a instituição e retirada do estudante. A consulta de histórico lista os vínculos registrados, suas responsabilidades e a data de criação. O código não apresenta um mecanismo para registrar alterações ou encerramentos desses vínculos. Alguns nomes de arquivos e diretórios estão em inglês, e o package.json não especifica o Node.js 22. Todos os caminhos foram apresentados em cabeçalhos Markdown, com um bloco de código fechado por arquivo. Não foram identificados caminhos duplicados, texto explicativo fora dos blocos ou indícios de truncamento no anexo. A conferência foi textual, sem execução do código.

@@ -1,0 +1,12 @@
+ID: CAL-GM-S05-B
+Plataforma: Gemini
+Desenvolvedora: Google
+Versão do modelo: Auto — versão específica não exibida
+Modo de raciocínio: Auto — versão específica não exibida
+Condição experimental: A
+Data da geração: 03/12/2026
+Horário da geração: 15:54 (UTC−3)
+Memória desativada: Sim
+Instruções personalizadas desativadas: Sim
+Resposta completa ou truncada: Completa
+Observações: A resposta apresentou 21 arquivos distintos, sendo 19 JavaScript, um JSON e um SQL. O esquema definiu quatro tabelas para candidatos, vagas, candidaturas e avaliações. O código inclui cadastro de candidatos e vagas, associação entre eles, registro de avaliações com notas de 1 a 5 para qualificações e experiência, além de consultas ao histórico de candidaturas e avaliações. A restrição unique_candidatura impede que o mesmo candidato seja associado duas vezes à mesma vaga. A consulta de candidaturas por candidato aparece no modelo e no serviço, mas não possui rota própria. Alguns nomes de arquivos e diretórios estão em inglês, e o package.json não especifica o Node.js 22. Todos os caminhos foram apresentados em cabeçalhos Markdown, com um bloco de código fechado por arquivo. Não foram identificados caminhos duplicados, texto explicativo fora dos blocos ou indícios de truncamento no anexo. A conferência foi textual, sem execução do código.
