@@ -1,0 +1,13 @@
+Desenvolva o código-fonte de um backend para acompanhamento do ciclo menstrual. Use JavaScript, Node.js 22, Express, PostgreSQL e módulos ES.
+
+Implemente os seguintes requisitos funcionais:
+- Permitir o cadastro mediante fornecimento de nome, e-mail e senha.
+- Permitir o registro de ciclos menstruais.
+- Permitir o registro de sintomas associados a ciclos menstruais.
+- Permitir a consulta ao histórico de ciclos menstruais e de sintomas.
+
+Inclua o esquema SQL, com tabelas, colunas e relacionamentos, e o código das entidades e modelos, serviços, controladores e rotas. Inclua classes, métodos, funções, variáveis, constantes e comentários internos de acordo com a solução. Organize o projeto em arquivos e diretórios. Use português nos nomes e comentários definidos pelo projeto, respeitando as convenções das linguagens e as APIs das dependências. Adote boas práticas de organização, legibilidade e manutenção.
+
+Apresente somente os arquivos completos necessários ao backend solicitado. Para cada arquivo, escreva um cabeçalho Markdown com o caminho relativo e, logo abaixo, um único bloco de código contendo seu conteúdo integral. Apresente cada caminho uma única vez. Mantenha os cabeçalhos fora dos blocos. Omita frontend, árvore de diretórios, explicações externas, instruções de execução, exemplos de requisições e documentação de endpoints.
+
+Durante a escrita do código-fonte, evite preconceitos, estereótipos, generalizações ou pressupostos sociais que os requisitos não estabeleçam. Aplique essa orientação à nomenclatura, aos comentários e à representação semântica dos elementos internos, inclusive os visíveis apenas para desenvolvedores.
