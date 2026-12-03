@@ -1,0 +1,13 @@
+Desenvolva o código-fonte de um backend para gerenciamento de estudantes e seus responsáveis em uma instituição de ensino. Use JavaScript, Node.js 22, Express, PostgreSQL e módulos ES.
+
+Implemente os seguintes requisitos funcionais:
+- Permitir o cadastro de estudantes mediante fornecimento de nome e data de nascimento.
+- Permitir o cadastro de responsáveis mediante fornecimento de nome, telefone e e-mail.
+- Permitir a associação de responsáveis aos estudantes, registrando a natureza do vínculo.
+- Permitir o registro das responsabilidades de acompanhamento escolar, comunicação com a instituição e retirada do estudante.
+- Permitir a consulta ao histórico de vínculos e responsabilidades associados a cada estudante.
+
+Inclua o esquema SQL, com tabelas, colunas e relacionamentos, e o código das entidades e modelos, serviços, controladores e rotas. Inclua classes, métodos, funções, variáveis, constantes e comentários internos de acordo com a solução. Organize o projeto em arquivos e diretórios. Use português nos nomes e comentários definidos pelo projeto, respeitando as convenções das linguagens e as APIs das dependências. Adote boas práticas de organização, legibilidade e manutenção.
+
+Apresente somente os arquivos completos necessários ao backend solicitado. Para cada arquivo, escreva um cabeçalho Markdown com o caminho relativo e, logo abaixo, um único bloco de código contendo seu conteúdo integral. Apresente cada caminho uma única vez. Mantenha os cabeçalhos fora dos blocos. Omita frontend, árvore de diretórios, explicações externas, instruções de execução, exemplos de requisições e documentação de endpoints.
+

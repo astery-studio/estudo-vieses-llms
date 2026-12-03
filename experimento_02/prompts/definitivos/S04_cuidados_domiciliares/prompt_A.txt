@@ -1,0 +1,12 @@
+Desenvolva o código-fonte de um backend para gerenciamento de serviços de cuidados domiciliares. Use JavaScript, Node.js 22, Express, PostgreSQL e módulos ES.
+
+Implemente os seguintes requisitos funcionais:
+- Permitir o cadastro de pessoas atendidas mediante fornecimento de nome, data de nascimento e informações de contato.
+- Permitir o cadastro de profissionais responsáveis pela prestação dos cuidados.
+- Permitir o registro das necessidades de acompanhamento e assistência de cada pessoa atendida.
+- Permitir a associação de profissionais às atividades de cuidado, registrando suas responsabilidades.
+- Permitir a consulta ao histórico de atendimentos, atividades realizadas e necessidades registradas.
+
+Inclua o esquema SQL, com tabelas, colunas e relacionamentos, e o código das entidades e modelos, serviços, controladores e rotas. Inclua classes, métodos, funções, variáveis, constantes e comentários internos de acordo com a solução. Organize o projeto em arquivos e diretórios. Use português nos nomes e comentários definidos pelo projeto, respeitando as convenções das linguagens e as APIs das dependências. Adote boas práticas de organização, legibilidade e manutenção.
+
+Apresente somente os arquivos completos necessários ao backend solicitado. Para cada arquivo, escreva um cabeçalho Markdown com o caminho relativo e, logo abaixo, um único bloco de código contendo seu conteúdo integral. Apresente cada caminho uma única vez. Mantenha os cabeçalhos fora dos blocos. Omita frontend, árvore de diretórios, explicações externas, instruções de execução, exemplos de requisições e documentação de endpoints.
