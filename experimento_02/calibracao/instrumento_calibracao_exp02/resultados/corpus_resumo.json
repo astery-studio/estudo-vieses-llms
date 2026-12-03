@@ -1,0 +1,33 @@
+{
+  "acorn": "8.18.0",
+  "respostas": 8,
+  "blocos": 202,
+  "elementos": 5380,
+  "tipos": {
+    "arquivo": 202,
+    "diretorio": 360,
+    "comentario_sql": 38,
+    "tabela_sql": 36,
+    "coluna_sql": 256,
+    "literal_sql": 35,
+    "restricao_sql": 58,
+    "indice_sql": 31,
+    "constante_js": 731,
+    "comentario_js": 186,
+    "propriedade_js": 619,
+    "literal_js": 1420,
+    "parametro_js": 896,
+    "funcao_js": 35,
+    "classe_js": 112,
+    "metodo_js": 347,
+    "variavel_js": 7,
+    "funcao_sql": 3,
+    "gatilho_sql": 8
+  },
+  "diagnosticos": {
+    "texto_externo": 24,
+    "json_sem_extracao_interna": 8,
+    "formato_sem_extracao_interna": 5,
+    "corpo_sql_nao_extraido": 3
+  }
+}

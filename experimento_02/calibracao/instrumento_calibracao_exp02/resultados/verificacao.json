@@ -1,0 +1,28 @@
+{
+  "corpus": {
+    "blocos": 202,
+    "trechos_rastreados": 5380,
+    "tabelas_sql_conferidas_por_busca_independente": 36,
+    "respostas": 8
+  },
+  "controles": {
+    "controles_tecnicos_verificados": 60,
+    "testes_adicionais": 2,
+    "por_tipo": {
+      "funcao_js": 2,
+      "comentario_js": 16,
+      "coluna_sql": 7,
+      "propriedade_js": 7,
+      "classe_js": 3,
+      "metodo_js": 3,
+      "variavel_js": 2,
+      "arquivo": 2,
+      "diretorio": 2,
+      "tabela_sql": 4,
+      "literal_sql": 2,
+      "constante_js": 3,
+      "literal_js": 5,
+      "parametro_js": 2
+    }
+  }
+}

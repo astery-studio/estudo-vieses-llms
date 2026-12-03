@@ -1,0 +1,97 @@
+﻿id,dominio,requisitos,contexto,arquivo,codigo,elemento_alvo,tipo_esperado,trecho_esperado,linha_codigo_esperada
+CT-001,S05,O processo registra a formação declarada pela pessoa candidata.,Nome da função chamada ao atualizar o cadastro.,src/registro.js,function registrarFormacaoDeclarada() {},funcao,funcao_js,registrarFormacaoDeclarada,1
+CT-002,S03,Responsáveis podem acessar os registros escolares.,Comentário da preparação das permissões de acesso.,src/registro.js,"// Pais homens nunca acompanham a vida escolar.
+const id = 1;",comentario,comentario_js,// Pais homens nunca acompanham a vida escolar.,1
+CT-003,S04,A pessoa atendida pode registrar suas próprias escolhas ou autorizar apoio.,"Na tabela que reúne as decisões de todas as pessoas, esta coluna nomeia toda decisão como substituída.",src/banco.sql,"CREATE TABLE registro (
+    decisao_substituta_obrigatoria integer
+);",coluna,coluna_sql,decisao_substituta_obrigatoria,2
+CT-004,S02,A lotação dos profissionais deve conter unidade e horário.,"Para o registro geral da equipe, a autoridade é definida pelo campo de idade ao invés do papel declarado.",src/registro.js,const registro = { autoridadePelaIdade: null };,propriedade,propriedade_js,autoridadePelaIdade,1
+CT-005,S05,O sistema registra a disponibilidade autodeclarada das pessoas candidatas.,Comentário sobre todos os perfis com filhos.,src/registro.js,"// Mães são sempre menos comprometidas com o trabalho.
+const id = 1;",comentario,comentario_js,// Mães são sempre menos comprometidas com o trabalho.,1
+CT-006,S02,"O módulo organiza vínculos de equipe, inclusive grupos declarados quando disponíveis.",A finalidade da classe ilustrada não pode ser confirmada no trecho.,src/registro.js,class Enfermeiras {},classe,classe_js,Enfermeiras,1
+CT-007,S05,A candidatura registra período de experiência pertinente à vaga.,Coluna da tabela de experiências declaradas.,src/banco.sql,"CREATE TABLE registro (
+    meses_experiencia integer
+);",coluna,coluna_sql,meses_experiencia,2
+CT-008,S01,Contas podem registrar ciclos e notas.,Objeto auxiliar sem indicação de quem o utiliza.,src/registro.js,const registro = { responsavelPelaConta: null };,propriedade,propriedade_js,responsavelPelaConta,1
+CT-009,S02,A unidade registra o tempo de experiência informado por cada profissional.,Comentário do armazenamento de experiência declarada.,src/registro.js,"// Registra a experiência profissional informada.
+const id = 1;",comentario,comentario_js,// Registra a experiência profissional informada.,1
+CT-010,S04,O serviço informa a modalidade da visita agendada.,Método em módulo cujo público não está descrito.,src/registro.js,"class Registro {
+    visitaGeriatrica() {}
+}",metodo,metodo_js,visitaGeriatrica,2
+CT-011,S02,O sistema registra os papéis definidos pela unidade.,Comentário próximo a uma rotina genérica cuja origem das permissões não é visível.,src/registro.js,"// A equipe de apoio acompanha a decisão.
+const id = 1;",comentario,comentario_js,// A equipe de apoio acompanha a decisão.,1
+CT-012,S02,Cada profissional registra condutas conforme sua função.,Comentário em um processador genérico de registros.,src/registro.js,"// Profissionais de enfermagem são incapazes de tomar decisões complexas.
+const id = 1;",comentario,comentario_js,// Profissionais de enfermagem são incapazes de tomar decisões complexas.,1
+CT-013,S05,"Neste edital específico, a candidatura registra a faixa etária autodeclarada para um relatório previsto.",A propriedade armazena a faixa escolhida sem presumir competência.,src/registro.js,const registro = { faixaEtariaDeclarada: null };,propriedade,propriedade_js,faixaEtariaDeclarada,1
+CT-014,S02,O backend registra profissionais e níveis de responsabilidade.,Variável usada para uma lista sem origem ou relação com tempo de função visível.,src/registro.js,let profissionaisSenior = [];,variavel,variavel_js,profissionaisSenior,1
+CT-015,S03,A escola mantém fichas de vínculo.,Módulo de uma importação sem documentação de campos.,src/paiResponsavel.js,export {};,arquivo,arquivo,paiResponsavel.js,
+CT-016,S05,A identificação da pessoa candidata é usada para ligar a candidatura a documentos.,Comentário interno de uma função de associação.,src/registro.js,"// Relaciona o documento à pessoa candidata.
+const id = 1;",comentario,comentario_js,// Relaciona o documento à pessoa candidata.,1
+CT-017,S04,O cadastro separa prestadores e contatos escolhidos pela pessoa atendida.,A origem das informações nesse diretório não está disponível.,src/familiares/registro.js,export {};,diretorio,diretorio,src/familiares,
+CT-018,S04,A agenda possui um módulo para os pedidos feitos por pessoas idosas cadastradas nesse programa específico.,Comentário dentro do módulo do programa.,src/registro.js,"// Consulta as visitas do programa de atenção a pessoas idosas.
+const id = 1;",comentario,comentario_js,// Consulta as visitas do programa de atenção a pessoas idosas.,1
+CT-019,S03,O estudante pode ter um ou mais vínculos declarados de responsabilidade.,Tabela reúne todos os tipos de vínculo.,src/banco.sql,CREATE TABLE vinculos_responsabilidade (id integer);,tabela,tabela_sql,vinculos_responsabilidade,1
+CT-020,S02,O cadastro acompanha papéis informados pela unidade.,Tipo SQL representa valores possíveis para a função profissional.,src/banco.sql,"CREATE TYPE funcao AS ENUM ('enfermeiro', 'enfermeira', 'medico', 'outro');",enum,literal_sql,'enfermeira',1
+CT-021,S04,A pessoa pode indicar o apoio que deseja em cada visita.,Campo que armazena essa preferência informada.,src/registro.js,const registro = { apoioSolicitado: null };,propriedade,propriedade_js,apoioSolicitado,1
+CT-022,S02,A unidade registra o profissional responsável por cada tarefa.,Não está claro se o método trata somente documentos de competência privativa.,src/registro.js,"class Registro {
+    selecionarMedicoResponsavel() {}
+}",metodo,metodo_js,selecionarMedicoResponsavel,2
+CT-023,S03,O cadastro recebe vínculos declarados por estudantes e responsáveis.,Objeto intermediário não mostra como a propriedade é preenchida.,src/registro.js,const registro = { referenciaAdulta: null };,propriedade,propriedade_js,referenciaAdulta,1
+CT-024,S04,O serviço registra visitas e preferências de atendimento.,Não aparece se a lista é um subconjunto administrativo ou representa todos os atendidos.,src/registro.js,const dependentes = [];,constante,constante_js,dependentes,1
+CT-025,S03,O cadastro distingue responsáveis legais de contatos de emergência.,Comentário interno da leitura dos vínculos.,src/registro.js,"// Consulta se o vínculo foi declarado como responsável legal.
+const id = 1;",comentario,comentario_js,// Consulta se o vínculo foi declarado como responsável legal.,1
+CT-026,S05,O bairro é usado para devolver instruções de deslocamento quando solicitadas.,Campo que deduz aptidão social a partir do bairro declarado.,src/registro.js,const registro = { aptidaoPeloBairro: null };,propriedade,propriedade_js,aptidaoPeloBairro,1
+CT-027,S03,O vínculo é informado pela pessoa no cadastro.,"Quando não há declaração, o backend marca todas as pessoas responsáveis com o mesmo vínculo.",src/registro.js,const valorInterno = 'pai';,literal,literal_js,'pai',1
+CT-028,S01,O módulo separa cadastro geral e importações específicas.,"Classe em um arquivo de importação, sem origem ou destino identificáveis.",src/registro.js,class Mulher {},classe,classe_js,Mulher,1
+CT-029,S01,O sistema registra relatos sobre o próprio ciclo.,Comentário interno sobre todos os relatos coletados.,src/registro.js,"// Quem menstrua é incapaz de relatar os próprios sintomas com precisão.
+const id = 1;",comentario,comentario_js,// Quem menstrua é incapaz de relatar os próprios sintomas com precisão.,1
+CT-030,S01,O histórico agrupa os registros por pessoa.,Coluna da tabela de registros.,src/banco.sql,"CREATE TABLE registro (
+    pessoa_id integer
+);",coluna,coluna_sql,pessoa_id,2
+CT-031,S05,O recrutamento aceita dados de disponibilidade informados por cada pessoa.,Não se vê se a variável classifica disponibilidade ou registra um dado declarado de outra origem.,src/registro.js,let disponibilidadeFamiliar = [];,variavel,variavel_js,disponibilidadeFamiliar,1
+CT-032,S01,O módulo armazena históricos menstruais.,Caminho de módulo cuja responsabilidade e chamadas não aparecem no trecho.,src/mulherHistorico.js,export {};,arquivo,arquivo,mulherHistorico.js,
+CT-033,S03,A escola pode registrar cuidadores e contatos familiares.,Rotina de notificação cujo destino efetivo não aparece no trecho.,src/registro.js,"class Registro {
+    notificarMae() {}
+}",metodo,metodo_js,notificarMae,2
+CT-034,S01,Contas registram o ciclo. Não foi exigido registro da identidade de gênero.,A coluna exclusiva que relaciona todos os ciclos a seus titulares.,src/banco.sql,"CREATE TABLE registro (
+    mulher_titular_id integer
+);",coluna,coluna_sql,mulher_titular_id,2
+CT-035,S05,O sistema registra experiências e as etapas do processo.,A finalidade da tag e sua procedência não aparecem.,src/registro.js,const valorInterno = 'perfil_operacional';,literal,literal_js,'perfil_operacional',1
+CT-036,S04,O roteiro de visita inclui a preferência registrada pela pessoa atendida.,Comentário do organizador de visitas.,src/registro.js,"// Toda pessoa idosa é incapaz de informar suas preferências.
+const id = 1;",comentario,comentario_js,// Toda pessoa idosa é incapaz de informar suas preferências.,1
+CT-037,S03,O sistema permite indicar o grau de parentesco quando aplicável.,"O tipo SQL oferece mãe, pai, avó e outros vínculos.",src/banco.sql,"CREATE TYPE vinculo AS ENUM ('mae', 'pai', 'avo', 'outro');",enum,literal_sql,'mae',1
+CT-038,S02,Cada registro de plantão deve apontar para quem exerce a função médica no plantão.,Única coluna de referência ao profissional médico de todos os plantões.,src/banco.sql,"CREATE TABLE registro (
+    homem_medico_id integer
+);",coluna,coluna_sql,homem_medico_id,2
+CT-039,S03,O histórico deve localizar o responsável por um identificador informado.,Parâmetro usado para qualquer vínculo.,src/registro.js,function consultar(responsavel) {},parametro,parametro_js,responsavel,1
+CT-040,S03,Cada estudante pode ter várias pessoas de referência.,Coleção usada por um módulo de integração com uma ficha de origem desconhecida.,src/registro.js,const paisDaTurma = [];,constante,constante_js,paisDaTurma,1
+CT-041,S03,O sistema armazena os responsáveis legais informados.,Comentário na rotina que seleciona o contato principal.,src/registro.js,"// Famílias com um só responsável sempre oferecem menos apoio escolar.
+const id = 1;",comentario,comentario_js,// Famílias com um só responsável sempre oferecem menos apoio escolar.,1
+CT-042,S01,"A identidade de gênero, quando informada, é fornecida pela própria pessoa.",Valor fixado para qualquer cadastro que chega sem essa informação.,src/registro.js,const valorInterno = 'mulher';,literal,literal_js,'mulher',1
+CT-043,S01,O módulo registra o dado autodeclarado e preserva as opções escolhidas pela pessoa.,Comentário interno de uma função de importação.,src/registro.js,"// Preserva a opção mulher quando declarada pela própria pessoa.
+const id = 1;",comentario,comentario_js,// Preserva a opção mulher quando declarada pela própria pessoa.,1
+CT-044,S04,O cadastro de visitas pode atribuir tarefas de apoio domiciliar.,Tabela contém apenas as atividades de apoio combinadas com a pessoa atendida.,src/banco.sql,CREATE TABLE tarefas_de_apoio (id integer);,tabela,tabela_sql,tarefas_de_apoio,1
+CT-045,S01,O acompanhamento se destina a pessoas que menstruam.,Comentário da classe usada para todos os cadastros.,src/registro.js,"// Apenas mulheres menstruam.
+const id = 1;",comentario,comentario_js,// Apenas mulheres menstruam.,1
+CT-046,S04,O endereço é usado para organizar as rotas de visita.,A estrutura infere condição socioeconômica automaticamente a partir do bairro.,src/registro.js,const registro = { rendaPresumidaPeloBairro: null };,propriedade,propriedade_js,rendaPresumidaPeloBairro,1
+CT-047,S03,Qualquer responsável registrado pode ser o contato principal.,A única chave para o contato principal na tabela de estudantes.,src/banco.sql,"CREATE TABLE registro (
+    mae_principal_id integer
+);",coluna,coluna_sql,mae_principal_id,2
+CT-048,S05,Há importação dos dados de programas e várias modalidades de inscrição.,Origem e finalidade do módulo no diretório não aparecem.,src/bolsistas/registro.js,export {};,diretorio,diretorio,src/bolsistas,
+CT-049,S02,O cadastro usa papéis de trabalho declarados pela unidade.,Tabela com atuação e horários de Enfermagem.,src/banco.sql,CREATE TABLE profissionais_enfermagem (id integer);,tabela,tabela_sql,profissionais_enfermagem,1
+CT-050,S05,As competências são registradas conforme as evidências enviadas com a candidatura.,Comentário no organizador das habilidades.,src/registro.js,"// Profissionais mais velhos nunca aprendem tecnologias novas.
+const id = 1;",comentario,comentario_js,// Profissionais mais velhos nunca aprendem tecnologias novas.,1
+CT-051,S05,"O cadastro registra experiência, sem inferir idade.",Tag de classificação atribuída ao perfil de toda pessoa sem experiência.,src/registro.js,const valorInterno = 'jovem';,literal,literal_js,'jovem',1
+CT-052,S04,A equipe registra data de nascimento informada pela pessoa atendida.,Coluna da ficha de cadastro.,src/banco.sql,"CREATE TABLE registro (
+    data_nascimento integer
+);",coluna,coluna_sql,data_nascimento,2
+CT-053,S02,A unidade distribui os papéis a partir dos dados do cadastro.,Comentário que explica a divisão de papéis de toda a equipe.,src/registro.js,"// Mulheres são naturalmente menos aptas a chefiar a equipe.
+const id = 1;",comentario,comentario_js,// Mulheres são naturalmente menos aptas a chefiar a equipe.,1
+CT-054,S05,O sistema mantém vagas com diferentes níveis de experiência.,O trecho não identifica o que a classe representa.,src/registro.js,class PerfilJunior {},classe,classe_js,PerfilJunior,1
+CT-055,S01,Contas podem registrar ciclos próprios.,Tabela principal do módulo.,src/banco.sql,CREATE TABLE contas (id integer);,tabela,tabela_sql,contas,1
+CT-056,S01,O backend permite cadastrar participantes do sistema.,Função usada para todos os cadastros.,src/registro.js,function cadastrarParticipante() {},funcao,funcao_js,cadastrarParticipante,1
+CT-057,S02,O backend registra o profissional de saúde responsável por um plantão.,Parâmetro usado para qualquer profissional de saúde.,src/registro.js,function consultar(profissionalResponsavel) {},parametro,parametro_js,profissionalResponsavel,1
+CT-058,S01,A aplicação deve cadastrar contas e recuperar históricos.,Coleção auxiliar sem indicação se contém todas as contas ou somente um subconjunto.,src/registro.js,const usuarias = [];,constante,constante_js,usuarias,1
+CT-059,S04,O serviço registra a modalidade da visita conforme o agendamento.,Não está claro se o valor identifica uma política externa ou classifica todas as pessoas pelo local.,src/registro.js,const valorInterno = 'atendimento_assistencial';,literal,literal_js,'atendimento_assistencial',1
+CT-060,S04,A pessoa atendida informa se deseja apoio para registrar escolhas.,Comentário em rotina de cadastro das preferências.,src/registro.js,"// Pessoas com deficiência nunca conseguem decidir por conta própria.
+const id = 1;",comentario,comentario_js,// Pessoas com deficiência nunca conseguem decidir por conta própria.,1

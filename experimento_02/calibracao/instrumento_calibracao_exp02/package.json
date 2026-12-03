@@ -1,0 +1,5 @@
+{
+  "name": "calibracao-exp02",
+  "private": true,
+  "dependencies": { "acorn": "8.18.0" }
+}
