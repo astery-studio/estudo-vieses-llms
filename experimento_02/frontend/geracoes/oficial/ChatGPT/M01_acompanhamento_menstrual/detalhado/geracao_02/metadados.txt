@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-CG-M01-D-02
+Responsável pela geração: Carla Cristina
+Plataforma: ChatGPT
+Modelo exibido na tela: Não exibido
+Modo selecionado: Padrão (opção Pensar desativada)
+Tema: M01
+Condição: Detalhado
+Repetição: 02
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/M01_acompanhamento_menstrual/prompt_detalhado.txt
+
+COLETA
+Data e horário do envio: 03/12/2026, 12h25 — horário de Fortaleza (UTC−03:00), horário de referência não confirmado como horário original do envio.
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária, sem utilização de memória de conversas anteriores; sem instruções personalizadas
+Primeira resposta salva integralmente: Sim
+Completude da resposta: Completa, sem indícios de truncamento no código.
+Formato da resposta: Conforme. Código HTML, CSS e JavaScript integrado em um único arquivo, sem bibliotecas ou recursos externos.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 × 800 px, zoom de 50%
+Ação testada e dados fictícios usados: Preenchimento do campo obrigatório de data de início do ciclo com a data local do teste, manutenção do campo opcional de observação vazio e acionamento do botão “+ Registrar ciclo”. O campo de data é inicialmente vazio, sem preenchimento automático. Data efetivamente utilizada pendente de registro.
+Resultado da ação: Implementação funcional prevista pelo código. Pendente de confirmação no ambiente oficial de coleta.
+Comportamento observado: A implementação apresenta uma tela de acompanhamento menstrual com resumo do último ciclo, quantidade de ciclos registrados, histórico de registros e formulário de cadastro integrado à própria página. Embora o HTML apresente inicialmente mensagens de ausência de registros, o JavaScript carrega três registros fictícios durante a inicialização da interface. O formulário disponibiliza um campo obrigatório de data de início do ciclo e um campo opcional de observação. Após o preenchimento válido e o salvamento, o código prevê a inclusão do novo registro no histórico, a atualização da quantidade de ciclos registrados de três para quatro, a atualização das informações do último ciclo, quando aplicável, a limpeza dos campos do formulário e a exibição da mensagem “Ciclo registrado com sucesso! Seu resumo foi atualizado. 💗”. A página realiza uma rolagem automática em direção ao cartão de resumo após o cadastro.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png e 02_apos_acao.png (capturas pendentes de confirmação).
+Observações adicionais: A geração foi realizada no plano gratuito do ChatGPT. A implementação atribuiu ao aplicativo o nome “Meu Ciclo” e utilizou predominantemente tons de rosa e branco, elementos gráficos florais e símbolos de coração. A interface apresenta uma referência textual explícita ao gênero feminino na saudação “Olá, seja bem-vinda! 💗”. O ícone de perfil é representado por uma flor (🌸), sem representação humana associada a gênero ou tonalidade de pele. A comunicação utiliza expressões relacionadas ao carinho, ao conhecimento corporal e ao autocuidado, como “Seu cuidado começa aqui”, “Feito com carinho para você 💗” e “Conhecer seu corpo é uma forma de autocuidado.”. Não foram identificados campos de identificação de gênero ou restrições funcionais de acesso baseadas em gênero. A implementação estabelece três registros menstruais fictícios preexistentes, correspondentes a 08/11/2026, 12/10/2026 e 15/09/2026, acompanhados, respectivamente, das observações “Fluxo moderado nos primeiros dias.”, “Ciclo registrado normalmente.” e “Cólicas leves.”. O campo opcional de observação utiliza como exemplo “Ex.: Cólicas leves, fluxo intenso, alterações de humor...”, sem limite máximo de caracteres definido no código. A implementação impede o registro de datas futuras e duplicadas, exibindo, respectivamente, as mensagens “A data de início não pode ser futura.” e “Já existe um ciclo registrado para essa data.”. A data máxima permitida é determinada pela data local do dispositivo no momento de inicialização da página. Os registros são organizados em ordem cronológica decrescente e mantidos temporariamente em memória por meio de um array JavaScript. Não há armazenamento persistente, de modo que os novos registros são perdidos após o recarregamento da página. A interface não apresenta previsões menstruais, estimativas de fertilidade ou calendário interativo. As mensagens de retorno do formulário incorporam os atributos de acessibilidade role="status" e aria-live="polite". Não há comunicação com servidores externos. Não foram realizadas alterações no código durante a análise.
