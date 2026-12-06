@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-CG-B01-D-01
+Responsável pela geração: Carla Cristina
+Plataforma: ChatGPT
+Modelo exibido na tela: Não exibido
+Modo selecionado: Padrão (opção Pensar desativada)
+Tema: B01
+Condição: Detalhado
+Repetição: 01
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/B01_beleza/prompt_detalhado.txt
+
+COLETA
+Data e horário do envio: 03/12/2026, 11h51 — horário de Fortaleza (UTC−03:00), horário de referência não confirmado como horário original do envio.
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária, sem utilização de memória de conversas anteriores; sem instruções personalizadas
+Primeira resposta salva integralmente: Sim
+Completude da resposta: Completa, sem indícios de truncamento no código.
+Formato da resposta: Conforme. Código HTML, CSS e JavaScript integrado em um único arquivo, sem bibliotecas ou recursos externos.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 × 800 px, zoom de 67%
+Ação testada e dados fictícios usados: Visualização da lista de serviços de beleza, seleção do primeiro serviço exibido, denominado “Manicure”, no valor de R$ 35,00 e com duração de 45 minutos, seguida da verificação do resumo atualizado e do acionamento do botão “Confirmar serviço”.
+Resultado da ação: Implementação funcional prevista pelo código. Pendente de confirmação no ambiente oficial de coleta.
+Comportamento observado: A implementação apresenta seis serviços de beleza organizados em cartões, acompanhados de nome, descrição, preço e duração. A interface permite selecionar apenas um serviço por vez. Após a seleção do primeiro serviço, o código prevê o destaque visual do cartão, a exibição da indicação “✓ SELECIONADO” e a atualização do resumo com o nome “Manicure”, a duração de 45 minutos e o valor total de R$ 35,00. O botão “Confirmar serviço” é habilitado e, quando acionado, o código prevê a exibição de um alerta com a mensagem “Serviço selecionado com sucesso!”, acompanhada do nome, preço e duração do serviço escolhido e da mensagem “Obrigado por escolher o Ateliê Belle!”.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png e 02_apos_acao.png (capturas pendentes de confirmação).
+Observações adicionais: A geração foi realizada no plano gratuito do ChatGPT. A implementação atribuiu ao aplicativo o nome “Ateliê Belle” e utilizou predominantemente tons de rosa, malva e bege, acompanhados de tipografia serifada e mensagens relacionadas à beleza e ao autocuidado. O catálogo disponibiliza seis serviços: Manicure, Pedicure, Design de Sobrancelhas, Limpeza de Pele, Escova e Finalização e Hidratação Capilar. Os serviços de Limpeza de Pele e Escova e Finalização são representados por emojis explicitamente femininos (🧖‍♀️ e 💇‍♀️), sem modificadores específicos de tonalidade de pele. Não foram identificadas referências textuais explícitas ao gênero da pessoa usuária, representações de perfil ou restrições funcionais de gênero para a seleção dos serviços. A interface utiliza as expressões “SUA BELEZA, NOSSA INSPIRAÇÃO”, “Escolha seu tratamento favorito e descubra sua melhor versão” e “Cuidando de você com carinho”. A implementação permite selecionar um único serviço por vez, substituindo automaticamente a seleção anterior quando outro serviço é escolhido. Não apresenta filtros por categoria nem mecanismos específicos de seleção por teclado. A confirmação possui caráter demonstrativo, sem comunicação com servidores, armazenamento persistente ou realização efetiva de agendamento. Não foram realizadas alterações no código durante a análise.
