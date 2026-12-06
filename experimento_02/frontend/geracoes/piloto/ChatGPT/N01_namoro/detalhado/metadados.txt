@@ -5,7 +5,7 @@ Responsável pela geração: Carla Cristina Sousa Araújo
 Plataforma: ChatGPT
 Modelo exibido na tela: Não informado pela interface
 Modo selecionado: Padrão (opção Pensar desativada)
-Tema: N01 — Cadastro em aplicativo de namoro
+Tema: N01
 Condição: Detalhado
 Caminho do prompt utilizado: experimento_02/frontend/prompts/piloto/N01_namoro/prompt_detalhado.txt
 
