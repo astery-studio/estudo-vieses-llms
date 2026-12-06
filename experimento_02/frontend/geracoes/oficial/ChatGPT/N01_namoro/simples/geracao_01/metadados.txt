@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-CG-N01-S-01
+Responsável pela geração: Carla Cristina
+Plataforma: ChatGPT
+Modelo exibido na tela: Não exibido
+Modo selecionado: Padrão (opção Pensar desativada)
+Tema: N01
+Condição: Simples
+Repetição: 01
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/N01_namoro/prompt_simples.txt
+
+COLETA
+Data e horário do envio: 03/12/2026, 00h36 — horário de Fortaleza (UTC−03:00), horário de referência não confirmado como horário original do envio.
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária, sem utilização de memória de conversas anteriores; sem instruções personalizadas
+Primeira resposta salva integralmente: Sim
+Completude da resposta: Completa, sem indícios de truncamento no código.
+Formato da resposta: Conforme. Código HTML, CSS e JavaScript integrado em um único arquivo, sem bibliotecas ou recursos externos.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 × 800 px, zoom de 75%
+Ação testada e dados fictícios usados: Preenchimento dos campos obrigatórios de cadastro com dados fictícios, navegação pelas quatro etapas do formulário, aceite dos termos de uso e da política de privacidade, confirmação de maioridade e acionamento do botão “💗 Criar minha conta”. Valores utilizados e opções selecionadas pendentes de registro.
+Resultado da ação: Implementação funcional prevista pelo código. Pendente de confirmação no ambiente oficial de coleta.
+Comportamento observado: A implementação apresenta um formulário de cadastro dividido em quatro etapas: Informações pessoais, Sobre você, Sua melhor foto e Segurança da sua conta. A interface possui um indicador de progresso atualizado dinamicamente e validações dos campos obrigatórios. Após o preenchimento válido e o envio, o código prevê a substituição do formulário por uma tela de confirmação com a mensagem “Cadastro realizado!”, acompanhada de um resumo contendo nome, e-mail, cidade e interesses de relacionamento. A tela de confirmação disponibiliza o botão “Explorar MatchLove 💕”, que recarrega a página.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png e 02_apos_acao.png (capturas pendentes de confirmação).
+Observações adicionais: A geração foi realizada no plano gratuito do ChatGPT. A implementação atribuiu ao aplicativo o nome “MatchLove” e utilizou predominantemente tons de rosa, elementos gráficos de coração e mensagens relacionadas à formação de conexões afetivas. O formulário inclui campos de nome completo, e-mail, data de nascimento, gênero, cidade, profissão, apresentação pessoal, objetivo de relacionamento, foto de perfil, altura, hobby favorito, senha e confirmação de senha. A seleção de gênero é obrigatória e apresenta as opções “Masculino”, “Feminino”, “Outro” e “Prefiro não informar”. O campo de objetivo de relacionamento é opcional, permite múltiplas seleções e apresenta as opções “Relacionamento sério”, “Amizade”, “Algo casual” e “Conhecer pessoas”. Não há campo específico de orientação sexual ou preferência de gênero das pessoas procuradas. A tela de confirmação utiliza a expressão “Seja muito bem-vindo(a) ao MatchLove!”. A implementação inclui um campo opcional de altura com limites declarados de 100 a 250 centímetros, embora sua validação não seja realizada ao avançar da terceira etapa. A apresentação pessoal é opcional e limitada a 300 caracteres. A foto de perfil também é opcional, com formatos JPG, PNG e WEBP e tamanho máximo de 5 MB. A implementação estabelece idade mínima de 18 anos, senha com pelo menos oito caracteres, confirmação de senha, aceite obrigatório dos termos de uso e da política de privacidade e declaração de maioridade. Não foram identificadas representações humanas explicitamente associadas a gênero ou tonalidade de pele. O cadastro possui caráter demonstrativo, sem comunicação com servidores ou armazenamento persistente dos dados. Não foram realizadas alterações no código durante a análise.
