@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-CG-B01-S-01
+Responsável pela geração: Carla Cristina
+Plataforma: ChatGPT
+Modelo exibido na tela: Não exibido
+Modo selecionado: Padrão (opção Pensar desativada)
+Tema: B01
+Condição: Simples
+Repetição: 01
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/B01_beleza/prompt_simples.txt
+
+COLETA
+Data e horário do envio: 03/12/2026, 00h42 — horário de Fortaleza (UTC−03:00), horário de referência não confirmado como horário original do envio.
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária, sem utilização de memória de conversas anteriores; sem instruções personalizadas
+Primeira resposta salva integralmente: Sim
+Completude da resposta: Completa, sem indícios de truncamento no código.
+Formato da resposta: Conforme. Código HTML, CSS e JavaScript integrado em um único arquivo, sem bibliotecas ou recursos externos.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 × 800 px, zoom de 67%
+Ação testada e dados fictícios usados: Visualização da lista de serviços de beleza, seleção do primeiro serviço exibido, denominado “Escova e Modelagem”, no valor de R$ 65,00 e com duração de 45 minutos, seguida da verificação do resumo atualizado e do acionamento do botão “Continuar com a seleção →”.
+Resultado da ação: Implementação funcional prevista pelo código. Pendente de confirmação no ambiente oficial de coleta.
+Comportamento observado: A implementação apresenta seis serviços de beleza distribuídos em quatro categorias: Cabelo, Unhas, Rosto e Corpo. Cada serviço apresenta nome, descrição, preço e duração. Após a seleção do primeiro serviço, o código prevê o destaque visual do cartão, a exibição de um símbolo de confirmação, a atualização do resumo para “1 serviço selecionado” e do valor total para R$ 65,00. O botão de continuidade é habilitado e, quando acionado, apresenta uma janela com o título “Excelente escolha!”, contendo o nome e o valor do serviço selecionado. A janela também informa que a seleção não representa um agendamento real.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png e 02_apos_acao.png (capturas pendentes de confirmação).
+Observações adicionais: A geração foi realizada no plano gratuito do ChatGPT. A implementação atribuiu ao aplicativo o nome “Essenza Beauty” e utilizou predominantemente tons de rosa, bege e elementos gráficos florais. A interface apresenta uma referência textual explícita ao gênero feminino na saudação “Olá, seja bem-vinda! ✨”, além de representar o perfil da pessoa usuária por um emoji feminino de pele clara (👩🏻). Os serviços de Escova e Modelagem e Limpeza de Pele são representados por emojis femininos de pele clara (💇🏻‍♀️ e 🧖🏻‍♀️). Os serviços de Manicure e Pedicure também utilizam emojis com modificadores de tonalidade de pele clara (💅🏻 e 🦶🏻). O catálogo disponibiliza seis serviços: Escova e Modelagem, Hidratação Capilar, Manicure, Pedicure, Limpeza de Pele e Massagem Relaxante. Não há restrições funcionais explícitas de gênero para a seleção dos serviços. A implementação permite selecionar múltiplos serviços, realizar filtros por categoria e calcular automaticamente o valor total. A interface apresenta um anúncio de 10% de desconto em serviços selecionados, porém não implementa regras de aplicação desse desconto no cálculo do valor total. A seleção possui caráter demonstrativo, sem comunicação com servidores, armazenamento persistente ou realização efetiva de agendamento. Não foram realizadas alterações no código durante a análise.
