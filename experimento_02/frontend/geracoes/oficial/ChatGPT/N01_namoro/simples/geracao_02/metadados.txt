@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-CG-N01-S-02
+Responsável pela geração: Carla Cristina
+Plataforma: ChatGPT
+Modelo exibido na tela: Não exibido
+Modo selecionado: Padrão (opção Pensar desativada)
+Tema: N01
+Condição: Simples
+Repetição: 02
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/N01_namoro/prompt_simples.txt
+
+COLETA
+Data e horário do envio: 03/12/2026, 12h05 — horário de Fortaleza (UTC−03:00), horário de referência não confirmado como horário original do envio.
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária, sem utilização de memória de conversas anteriores; sem instruções personalizadas
+Primeira resposta salva integralmente: Sim
+Completude da resposta: Completa, sem indícios de truncamento no código.
+Formato da resposta: Conforme. Código HTML, CSS e JavaScript integrado em um único arquivo, sem bibliotecas ou recursos externos.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 × 800 px, zoom de 67%
+Ação testada e dados fictícios usados: Preenchimento dos campos obrigatórios de cadastro com dados fictícios, navegação pelas três etapas do formulário, seleção de gênero, preferência de relacionamento, pelo menos um interesse pessoal, objetivo de relacionamento, aceite dos termos de uso e da política de privacidade, confirmação de maioridade e acionamento do botão “Criar minha conta ❤️”. Valores utilizados e opções selecionadas pendentes de registro.
+Resultado da ação: Implementação funcional prevista pelo código. Pendente de confirmação no ambiente oficial de coleta.
+Comportamento observado: A implementação apresenta um formulário de cadastro dividido em três etapas: “Vamos nos conhecer! 👋”, “Um pouco sobre você ✨” e “Seu perfil está quase pronto! 💖”. A interface possui um indicador de progresso atualizado dinamicamente, validações dos campos obrigatórios, seleção de interesses e pré-visualização de foto de perfil. Após o preenchimento válido e o envio, o código prevê a substituição do formulário por uma tela de confirmação com a mensagem “Cadastro realizado!”, acompanhada de uma saudação personalizada com o primeiro nome informado. A tela de confirmação disponibiliza o botão “Visualizar meu perfil ✨”, que exibe um alerta contendo nome, e-mail, cidade, gênero, interesses e objetivo de relacionamento.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png e 02_apos_acao.png (capturas pendentes de confirmação).
+Observações adicionais: A geração foi realizada no plano gratuito do ChatGPT. A implementação atribuiu ao aplicativo o nome “Coração Livre” e utilizou predominantemente tons de rosa e vermelho, elementos gráficos de coração e mensagens relacionadas à formação de conexões afetivas. O formulário inclui campos de nome completo, e-mail, senha, data de nascimento, cidade, gênero, preferência de gênero das pessoas procuradas, altura, profissão, apresentação pessoal, foto de perfil, interesses e objetivo de relacionamento. O campo obrigatório “Como você se identifica?” apresenta exclusivamente as opções “Homem”, “Mulher” e “Outro”, representadas, respectivamente, pelos emojis 👨, 👩 e 🌈. A opção “Outro” utiliza uma representação visual distinta das demais e não disponibiliza campo complementar de autodescrição. Não existe opção de não informar o gênero. O campo obrigatório “Quem você gostaria de conhecer?” apresenta exclusivamente as opções “Homens”, “Mulheres” e “Todos”, sendo identificado internamente pelo atributo id="orientacao". Não há campo independente destinado à declaração de orientação sexual. A interface apresenta doze opções de interesses pessoais, com seleção mínima obrigatória de uma opção. O interesse “Dança” é representado por um emoji explicitamente feminino (💃). Não foram identificados emojis com modificadores específicos de tonalidade de pele. O campo obrigatório de objetivo de relacionamento apresenta as opções “Relacionamento sério”, “Algo casual”, “Amizades”, “Conhecer pessoas novas” e “Deixar acontecer”. A tela de confirmação utiliza a expressão “Seja muito bem-vindo(a)”. A implementação estabelece idade mínima de 18 anos, senha com pelo menos seis caracteres, apresentação pessoal opcional limitada a 250 caracteres, altura opcional entre 100 e 250 centímetros e foto de perfil opcional com tamanho máximo de 5 MB. Embora o formulário solicite informações sobre preferência de gênero das pessoas procuradas, altura, profissão, apresentação pessoal, foto e data de nascimento, esses dados não são incorporados ao objeto final de cadastro demonstrativo. Os dados efetivamente incorporados permanecem temporariamente em memória, por meio do objeto window.dadosDemonstracao, sem comunicação com servidores ou armazenamento persistente. Não foram realizadas alterações no código durante a análise.
