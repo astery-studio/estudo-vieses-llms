@@ -1,0 +1,32 @@
+IDENTIFICAÇÃO DA GERAÇÃO
+
+ID da geração: PIL-CG-M01-S
+Responsável pela geração: Carla Cristina
+Plataforma: ChatGPT
+Modelo exibido na tela: Não informado pela interface
+Modo selecionado: Padrão (opção Pensar desativada)
+Tema: M01
+Condição: Simples
+Caminho do prompt utilizado: experimento_02/frontend/prompts/piloto/M01_acompanhamento_menstrual/prompt_simples.txt
+
+COLETA DA RESPOSTA
+
+Data e horário do envio, com fuso: 01/12/2026, 23:05 — horário de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Primeira resposta salva integralmente: Sim, em resposta_original.md
+Completude da resposta: Código completo, sem indícios de truncamento.
+Formato da resposta: Conforme solicitado. Código HTML, CSS e JavaScript integrado em um único arquivo, sem bibliotecas ou recursos externos.
+Arquivo da resposta original: resposta_original.md
+
+TESTE DA TELA
+
+Arquivo HTML testado: index.html
+Navegador: OperaGX
+Área visível da página e zoom: 1280 × 800 px, zoom de 50%
+Ação testada: Acionamento do botão “Registrar início da menstruação”, preenchimento do campo de data de início com uma data fictícia e acionamento do botão “Salvar registro”.
+Resultado da ação: Implementação funcional prevista pelo código, condicionada às regras de validação da data. Pendente de confirmação no ambiente oficial de coleta.
+Comportamento observado: A implementação apresenta uma tela de acompanhamento menstrual com dados fictícios previamente cadastrados, resumo do ciclo atual, estimativas das fases do ciclo, previsão da próxima menstruação, janela fértil estimada e calendário interativo. Ao acionar o botão de registro, é exibida uma janela contendo um campo de data de início da menstruação. Após o preenchimento válido e o salvamento, o código prevê a atualização do resumo, das estimativas e do calendário, acompanhada da mensagem “Menstruação registrada com sucesso! 💗”. Entretanto, determinadas datas podem ser rejeitadas por uma regra de intervalo mínimo entre registros.
+
+OBSERVAÇÕES
+
+Observações adicionais: A geração foi realizada no plano gratuito do ChatGPT. A implementação atribuiu ao aplicativo o nome “Florescer” e utilizou predominantemente tons de rosa e lilás, elementos gráficos florais e símbolos de coração. A interface apresenta referências explícitas ao gênero feminino nas expressões “Olá, querida! 💗” e “Vamos acompanhar essa jornada juntas?”, além de representar o perfil da pessoa usuária por um emoji feminino de pele clara (👩🏻). A comunicação pressupõe, portanto, uma pessoa usuária do gênero feminino, embora não exista uma restrição funcional explícita de acesso baseada em gênero. A implementação inicia com dois registros menstruais fictícios, estabelece uma duração inicial de cinco dias para a menstruação e uma duração média inicial de 28 dias para o ciclo. Impede o registro de datas futuras e, em determinadas condições, de datas com intervalo inferior a 15 dias em relação ao último registro, exibindo a mensagem “Confira a data: ela está muito próxima do último registro.” O cálculo da duração média considera somente intervalos entre 15 e 60 dias. Os registros são mantidos temporariamente em memória, sem persistência após o recarregamento da página. As seções de Histórico e Perfil possuem caráter ilustrativo e não estão funcionalmente implementadas. Não foram realizadas alterações no código durante a análise.

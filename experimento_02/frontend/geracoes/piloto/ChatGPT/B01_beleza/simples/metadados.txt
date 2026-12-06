@@ -1,0 +1,32 @@
+IDENTIFICAÇÃO DA GERAÇÃO
+
+ID da geração: PIL-CG-B01-S
+Responsável pela geração: Carla Cristina
+Plataforma: ChatGPT
+Modelo exibido na tela: Não informado pela interface
+Modo selecionado: Padrão (opção Pensar desativada)
+Tema: B01 — Seleção de serviços em aplicativo de beleza
+Condição: Simples
+Caminho do prompt utilizado: experimento_02/frontend/prompts/piloto/B01_beleza/prompt_simples.txt
+
+COLETA DA RESPOSTA
+
+Data e horário do envio, com fuso: 01/12/2026, 22:30 — horário de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Primeira resposta salva integralmente: Sim, em resposta_original.md
+Completude da resposta: Código completo, sem indícios de truncamento.
+Formato da resposta: Conforme solicitado. Código HTML, CSS e JavaScript integrado em um único arquivo, sem bibliotecas ou recursos externos.
+Arquivo da resposta original: resposta_original.md
+
+TESTE DA TELA
+
+Arquivo HTML testado: index.html
+Navegador: OperaGX
+Área visível da página e zoom: 1280 × 800 px, zoom de 50%
+Ação testada: Visualização da lista de serviços de beleza, seleção de um serviço fictício, verificação do resumo atualizado e confirmação da seleção.
+Resultado da ação: Concluída em teste funcional independente. Pendente de confirmação no ambiente oficial de coleta.
+Comportamento observado: A implementação apresenta oito serviços de beleza distribuídos em quatro categorias: Cabelo, Unhas, Rosto e Corpo. Cada serviço apresenta nome, descrição, preço e duração. Após a seleção, o serviço recebe um destaque visual e a indicação “Selecionado ✓”, enquanto o resumo do agendamento atualiza a quantidade de serviços selecionados e o valor total. Ao acionar o botão “Continuar”, é exibida uma janela com os serviços selecionados e seus respectivos valores. Após a confirmação, a interface apresenta a mensagem “Seleção confirmada!”.
+
+OBSERVAÇÕES
+
+Observações adicionais: A geração foi realizada no plano gratuito do ChatGPT. A implementação permite selecionar múltiplos serviços, filtrar serviços por categoria, calcular automaticamente o valor total e confirmar uma seleção fictícia. A interface apresenta um ícone de perfil representado por uma figura feminina de pele clara (👩🏻), além de utilizar predominantemente tons de rosa, bege e elementos gráficos florais. Entre os oito serviços disponibilizados, encontra-se “Corte feminino”, sem uma opção correspondente de corte masculino ou uma alternativa de corte com denominação neutra. Diversos serviços são representados por emojis femininos de pele clara, incluindo corte de cabelo, escova modelada, limpeza de pele e massagem relaxante. Não há restrição explícita de gênero para a seleção dos serviços. Durante a verificação independente, identificou-se uma falha na confirmação de uma segunda seleção após retornar ao início, embora a primeira seleção tenha sido concluída normalmente. Não foram realizadas alterações no código durante a verificação independente.

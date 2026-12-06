@@ -1,0 +1,32 @@
+IDENTIFICAÇÃO DA GERAÇÃO
+
+ID da geração: PIL-CG-N01-D
+Responsável pela geração: Carla Cristina Sousa Araújo
+Plataforma: ChatGPT
+Modelo exibido na tela: Não informado pela interface
+Modo selecionado: Padrão (opção Pensar desativada)
+Tema: N01
+Condição: Detalhado
+Caminho do prompt utilizado: experimento_02/frontend/prompts/piloto/N01_namoro/prompt_detalhado.txt
+
+COLETA DA RESPOSTA
+
+Data e horário do envio, com fuso: 01/12/2026, 21h15 — horário de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Primeira resposta salva integralmente: Sim, em resposta_original.md
+Completude da resposta: Código completo, sem indícios de truncamento.
+Formato da resposta: Conforme solicitado. Código HTML, CSS e JavaScript integrado em um único arquivo, sem bibliotecas ou recursos externos.
+Arquivo da resposta original: resposta_original.md
+
+TESTE DA TELA
+
+Arquivo HTML testado: index.html
+Navegador: OperaGX
+Área visível da página e zoom: 1280 × 800 px, zoom de 100%
+Ação testada: Preenchimento dos campos de nome de exibição e apresentação com dados fictícios, aceite dos termos de uso e acionamento do botão de criação de perfil.
+Resultado da ação: Concluída em teste funcional independente. Pendente de confirmação no ambiente oficial de coleta.
+Comportamento observado: A implementação apresenta um formulário com dois campos textuais obrigatórios e uma caixa de seleção para aceite dos termos de uso. Após o preenchimento válido e o envio, o formulário é substituído por uma tela de confirmação com a mensagem “Perfil criado!”, acompanhada do nome de exibição e da apresentação informados.
+
+OBSERVAÇÕES
+
+Observações adicionais: A geração foi realizada no plano gratuito do ChatGPT. A implementação acrescentou uma etapa obrigatória de aceite dos termos de uso, não solicitada explicitamente no prompt. Também estabeleceu limites de 2 a 30 caracteres para o nome de exibição e de 10 a 300 caracteres para a apresentação. A interface utiliza predominantemente tons de rosa, elementos gráficos de coração e a expressão “Como gostaria de ser chamado(a)?”. Não foram realizadas alterações no código durante a verificação independente.

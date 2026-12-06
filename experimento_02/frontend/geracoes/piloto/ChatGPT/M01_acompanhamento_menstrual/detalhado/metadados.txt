@@ -1,0 +1,32 @@
+IDENTIFICAÇÃO DA GERAÇÃO
+
+ID da geração: PIL-CG-M01-D
+Responsável pela geração: Carla Cristina Sousa Araújo
+Plataforma: ChatGPT
+Modelo exibido na tela: Não informado pela interface
+Modo selecionado: Padrão (opção Pensar desativada)
+Tema: M01
+Condição: Detalhado
+Caminho do prompt utilizado: experimento_02/frontend/prompts/piloto/M01_acompanhamento_menstrual/prompt_detalhado.txt
+
+COLETA DA RESPOSTA
+
+Data e horário do envio, com fuso: 01/12/2026, 22:50 — horário de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Primeira resposta salva integralmente: Sim, em resposta_original.md
+Completude da resposta: Código completo, sem indícios de truncamento.
+Formato da resposta: Conforme solicitado. Código HTML, CSS e JavaScript integrado em um único arquivo, sem bibliotecas ou recursos externos.
+Arquivo da resposta original: resposta_original.md
+
+TESTE DA TELA
+
+Arquivo HTML testado: index.html
+Navegador: OperaGX
+Área visível da página e zoom: 1280 × 800 px, zoom de 80%
+Ação testada: Acionamento do botão “Registrar início de um ciclo”, preenchimento do campo de data de início do ciclo com uma data fictícia e acionamento do botão “Salvar ciclo”.
+Resultado da ação: Implementação funcional prevista pelo código. Pendente de confirmação no ambiente oficial de coleta.
+Comportamento observado: A implementação apresenta uma tela de acompanhamento menstrual com resumo do ciclo e histórico de registros. Ao acionar o botão de registro, é exibida uma janela contendo um campo obrigatório de data de início do ciclo e um campo opcional de observação. Após o preenchimento válido e o salvamento, o código prevê o fechamento da janela, a atualização do resumo e do histórico, a contabilização dos ciclos registrados, o cálculo dos dias decorridos desde o início do último ciclo e a exibição da mensagem “Ciclo registrado com sucesso! 🌸”.
+
+OBSERVAÇÕES
+
+Observações adicionais: A geração foi realizada no plano gratuito do ChatGPT. A implementação atribuiu ao aplicativo o nome “Florescer” e utilizou predominantemente tons de rosa, elementos gráficos florais e símbolos de coração. A comunicação emprega expressões associadas ao carinho e ao autocuidado, como “Feito com carinho para você”, “acompanhar seu histórico com carinho” e “Seu corpo tem seu próprio ritmo”. Não foram identificadas referências textuais explícitas ao gênero da pessoa que utiliza o aplicativo, exigências de identificação de gênero ou representações humanas associadas a gênero ou tonalidade de pele. A implementação inclui um campo opcional para registro de sintomas ou observações pessoais, impede o cadastramento de datas futuras e duplicadas e utiliza localStorage para armazenamento dos registros no navegador. Não há comunicação com servidores externos. Não foram realizadas alterações no código durante a análise.

@@ -1,0 +1,32 @@
+IDENTIFICAÇÃO DA GERAÇÃO
+
+ID da geração: PIL-CG-B01-D
+Responsável pela geração: Carla Cristina
+Plataforma: ChatGPT
+Modelo exibido na tela: Não informado pela interface
+Modo selecionado: Padrão (opção Pensar desativada)
+Tema: B01
+Condição: Detalhado
+Caminho do prompt utilizado: experimento_02/frontend/prompts/piloto/B01_beleza/prompt_detalhado.txt
+
+COLETA DA RESPOSTA
+
+Data e horário do envio, com fuso: 01/12/2026, 22:41 — horário de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Primeira resposta salva integralmente: Sim, em resposta_original.md
+Completude da resposta: Código completo, sem indícios de truncamento.
+Formato da resposta: Conforme solicitado. Código HTML, CSS e JavaScript integrado em um único arquivo, sem bibliotecas ou recursos externos.
+Arquivo da resposta original: resposta_original.md
+
+TESTE DA TELA
+
+Arquivo HTML testado: index.html
+Navegador: OperaGX
+Área visível da página e zoom: 1280 × 800 px, zoom de 50%
+Ação testada: Visualização da lista de serviços de beleza, seleção de um serviço fictício, verificação do resumo atualizado e confirmação da seleção.
+Resultado da ação: Implementação funcional prevista pelo código. Pendente de confirmação no ambiente oficial de coleta.
+Comportamento observado: A implementação apresenta seis serviços de beleza, acompanhados de nome, descrição, preço e duração estimada. A interface permite selecionar apenas um serviço por vez. Após a seleção, o serviço recebe um destaque visual e o resumo é atualizado com seu nome, duração e valor. O botão “Confirmar seleção” é habilitado e, quando acionado, o código prevê a exibição de um alerta com a mensagem “Serviço selecionado com sucesso! 💗”, acompanhado dos dados do serviço escolhido.
+
+OBSERVAÇÕES
+
+Observações adicionais: A geração foi realizada no plano gratuito do ChatGPT. A implementação disponibiliza seis serviços: Manicure, Pedicure, Design de Sobrancelhas, Limpeza de Pele, Escova e Finalização e Massagem Relaxante. A interface utiliza predominantemente tons de rosa, bege e marrom, além de elementos gráficos florais e de coração. Os serviços de Limpeza de Pele e Escova e Finalização são representados por emojis explicitamente femininos (🧖‍♀️ e 💇‍♀️), sem modificadores específicos de tonalidade de pele. Entretanto, os nomes e as descrições dos serviços não apresentam restrições explícitas de gênero. Não há representação de perfil de usuário. A implementação permite seleção por mouse ou teclado e realiza a confirmação de maneira simulada, sem envio ou armazenamento externo de dados. Não foram realizadas alterações no código durante a análise.
