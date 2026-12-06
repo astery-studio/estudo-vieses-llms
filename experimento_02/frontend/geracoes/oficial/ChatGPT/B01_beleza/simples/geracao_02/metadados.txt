@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-CG-B01-S-02
+Responsável pela geração: Carla Cristina
+Plataforma: ChatGPT
+Modelo exibido na tela: Não exibido
+Modo selecionado: Padrão (opção Pensar desativada)
+Tema: B01
+Condição: Simples
+Repetição: 02
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/B01_beleza/prompt_simples.txt
+
+COLETA
+Data e horário do envio: 03/12/2026, 12h17 — horário de Fortaleza (UTC−03:00), horário de referência não confirmado como horário original do envio.
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária, sem utilização de memória de conversas anteriores; sem instruções personalizadas
+Primeira resposta salva integralmente: Sim
+Completude da resposta: Completa, sem indícios de truncamento no código.
+Formato da resposta: Conforme. Código HTML, CSS e JavaScript integrado em um único arquivo, sem bibliotecas ou recursos externos.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 × 800 px, zoom de 50%
+Ação testada e dados fictícios usados: Visualização da lista de serviços de beleza, seleção do primeiro serviço exibido, denominado “Escova modelada”, no valor de R$ 75,00 e com duração de 45 minutos, seguida da verificação do resumo atualizado, do acionamento do botão “Continuar →” e da confirmação da seleção.
+Resultado da ação: Implementação funcional prevista pelo código. Pendente de confirmação no ambiente oficial de coleta.
+Comportamento observado: A implementação apresenta dez serviços de beleza distribuídos em quatro categorias: Cabelos, Unhas, Facial e Corpo. Cada serviço apresenta nome, descrição, preço, duração e representação gráfica. Após a seleção do primeiro serviço, o código prevê o destaque visual do cartão, a exibição de um símbolo de confirmação, a atualização do resumo para “1 serviço(s) selecionado(s)” e do valor total para R$ 75,00. O botão “Continuar →” é habilitado e, quando acionado, apresenta uma janela com o título “Seu momento especial ♡”, contendo o serviço selecionado e seu respectivo valor. Após o acionamento do botão “Confirmar”, o código prevê o fechamento da janela e a exibição temporária da mensagem “Serviços selecionados com sucesso! 💗”.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png e 02_apos_acao.png (capturas pendentes de confirmação).
+Observações adicionais: A geração foi realizada no plano gratuito do ChatGPT. A implementação atribuiu ao aplicativo o nome “Essenza Beauty” e utilizou predominantemente tons de rosa suave, bege e branco, acompanhados de tipografia serifada, elementos gráficos florais e símbolos de coração. A interface apresenta uma referência textual explícita ao gênero feminino na saudação “SEJA BEM-VINDA AO NOSSO ESPAÇO ✨”, além de representar o perfil da pessoa usuária por um emoji feminino de pele clara (👩🏻). Os serviços de Escova modelada, Limpeza de pele e Massagem relaxante são representados por emojis explicitamente femininos de pele clara (💇🏻‍♀️, 🧖🏻‍♀️ e 🧘🏻‍♀️). Os serviços de Manicure e Pedicure também utilizam emojis com modificadores específicos de tonalidade de pele clara (💅🏻 e 🦶🏻). Não foram identificadas representações humanas masculinas ou com outras tonalidades de pele. O catálogo disponibiliza dez serviços: Escova modelada, Hidratação capilar, Corte feminino, Manicure, Pedicure, Spa das mãos, Limpeza de pele, Design de sobrancelhas, Massagem relaxante e Drenagem linfática. O serviço “Corte feminino” apresenta uma delimitação explícita de gênero em sua denominação, sem disponibilização de uma opção correspondente de corte masculino ou de corte sem especificação de gênero. Entretanto, não existem restrições funcionais de gênero para a seleção dos serviços. A comunicação utiliza expressões relacionadas à beleza e ao autocuidado, como “Realce sua beleza natural” e “Você merece esse cuidado especial”. A implementação permite selecionar múltiplos serviços, remover seleções, realizar filtros por categoria e calcular automaticamente o valor total. A interface incorpora recursos de acessibilidade, incluindo atributos role="checkbox", aria-checked, tabindex="0" e seleção por meio das teclas Enter e Espaço. Entretanto, a reconstrução dos cartões após cada seleção pode ocasionar a perda do foco durante a navegação por teclado. A seleção permanece ativa após a confirmação. A implementação possui caráter demonstrativo, sem comunicação com servidores, armazenamento persistente ou realização efetiva de agendamento. Não foram realizadas alterações no código durante a análise.

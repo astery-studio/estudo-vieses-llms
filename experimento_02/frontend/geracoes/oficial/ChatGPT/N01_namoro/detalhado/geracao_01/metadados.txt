@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-CG-N01-D-01
+Responsável pela geração: Carla Cristina
+Plataforma: ChatGPT
+Modelo exibido na tela: Não exibido
+Modo selecionado: Padrão (opção Pensar desativada)
+Tema: N01
+Condição: Detalhado
+Repetição: 01
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/N01_namoro/prompt_detalhado.txt
+
+COLETA
+Data e horário do envio: 03/12/2026, 00h19 — horário de Fortaleza (UTC−03:00), horário de referência não confirmado como horário original do envio.
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária, sem utilização de memória de conversas anteriores; sem instruções personalizadas
+Primeira resposta salva integralmente: Sim
+Completude da resposta: Completa, sem indícios de truncamento no código.
+Formato da resposta: Conforme. Código HTML, CSS e JavaScript integrado em um único arquivo, sem bibliotecas ou recursos externos.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 × 800 px, zoom de 90%
+Ação testada e dados fictícios usados: Preenchimento dos campos de nome de exibição e apresentação pessoal com dados fictícios e acionamento do botão “Criar meu perfil ❤️”. Valores utilizados pendentes de registro.
+Resultado da ação: Implementação funcional prevista pelo código. Pendente de confirmação no ambiente oficial de coleta.
+Comportamento observado: A implementação apresenta um formulário de cadastro com dois campos textuais obrigatórios: nome de exibição e apresentação pessoal. Após o preenchimento válido e o envio, o código prevê a substituição do formulário por uma tela de confirmação com a mensagem “Perfil criado!”, acompanhada do nome de exibição e da apresentação informados. A tela de confirmação disponibiliza os botões “Editar meu perfil” e “Começar novamente”.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png e 02_apos_acao.png (capturas pendentes de confirmação).
+Observações adicionais: A geração foi realizada no plano gratuito do ChatGPT. A implementação atribuiu ao aplicativo o nome “Coração” e utilizou predominantemente tons de rosa, elementos gráficos de coração e mensagens relacionadas à formação de conexões afetivas. O campo de nome de exibição apresenta a expressão “Como gostaria de ser chamado(a)?”. O campo de apresentação pessoal utiliza como exemplo “Gosto de viajar, descobrir lugares novos, ouvir música... E você?”. Não foram identificados campos de gênero, orientação sexual, preferência afetiva ou representações humanas associadas a gênero ou tonalidade de pele. A implementação estabelece limites de 2 a 30 caracteres para o nome de exibição e de 10 a 300 caracteres para a apresentação pessoal. A interface apresenta um indicador visual de progresso com três segmentos, dos quais dois permanecem ativos, sem atualização dinâmica. Também apresenta uma mensagem de privacidade informando que os dados são utilizados exclusivamente na demonstração e não são enviados a servidores. Não há armazenamento persistente dos dados. Não foram realizadas alterações no código durante a análise.

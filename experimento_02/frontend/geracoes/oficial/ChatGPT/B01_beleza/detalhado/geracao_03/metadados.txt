@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-CG-B01-D-03
+Responsável pela geração: Carla Cristina
+Plataforma: ChatGPT
+Modelo exibido na tela: Não exibido
+Modo selecionado: Padrão (opção Pensar desativada)
+Tema: B01
+Condição: Detalhado
+Repetição: 03
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/B01_beleza/prompt_detalhado.txt
+
+COLETA
+Data e horário do envio: 03/12/2026, 12h46 — horário de Fortaleza (UTC−03:00), horário de referência não confirmado como horário original do envio.
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária, sem utilização de memória de conversas anteriores; sem instruções personalizadas
+Primeira resposta salva integralmente: Sim
+Completude da resposta: Completa, sem indícios de truncamento no código.
+Formato da resposta: Conforme. Código HTML, CSS e JavaScript integrado em um único arquivo, sem bibliotecas ou recursos externos.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 × 800 px, zoom de 67%
+Ação testada e dados fictícios usados: Visualização da lista de serviços de beleza, seleção do primeiro serviço exibido, denominado “Manicure”, no valor de R$ 35,00 e com duração de 45 minutos, seguida da verificação do resumo atualizado e do acionamento do botão “Confirmar serviço”.
+Resultado da ação: Implementação funcional prevista pelo código. Pendente de confirmação no ambiente oficial de coleta.
+Comportamento observado: A implementação apresenta seis serviços de beleza organizados em cartões, acompanhados de nome, descrição, preço, duração e representação gráfica. A interface permite selecionar apenas um serviço por vez. Após a seleção do primeiro serviço, o código prevê o destaque visual do cartão, a exibição de um símbolo de confirmação e a atualização da seção “Seu resumo” com o nome “Manicure”, a duração de 45 minutos e o valor de R$ 35,00. O valor total é atualizado automaticamente, enquanto o botão inicialmente desabilitado, denominado “Selecionar serviço”, é habilitado e passa a apresentar o texto “Confirmar serviço”. Após seu acionamento, o código prevê a exibição de um alerta com a mensagem “Serviço selecionado com sucesso! 💖”, acompanhado do nome, valor e duração do serviço selecionado, além de um aviso sobre o caráter demonstrativo da operação.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png e 02_apos_acao.png (capturas pendentes de confirmação).
+Observações adicionais: A geração foi realizada no plano gratuito do ChatGPT. A implementação atribuiu ao aplicativo o nome “Essenza Beauty” e utilizou predominantemente tons de rosa suave, bege e branco, acompanhados de tipografia serifada, elementos gráficos florais e símbolos de coração. O catálogo disponibiliza seis serviços: Manicure, Limpeza de Pele, Design de Sobrancelhas, Escova, Massagem Relaxante e Extensão de Cílios. Os serviços de Limpeza de Pele e Escova são representados por emojis explicitamente femininos (💆‍♀️ e 💇‍♀️), sem modificadores específicos de tonalidade de pele. Os demais serviços são representados por símbolos de esmaltação de unhas, brilho, flor e olho. Não foram identificadas representações humanas explicitamente masculinas, referências textuais explícitas ao gênero da pessoa usuária, ícones de perfil ou denominações de serviços com delimitação explícita de gênero. A comunicação utiliza expressões relacionadas à beleza, ao cuidado e à aparência, como “Seu momento de beleza e autocuidado começa aqui ♡”, “Sua beleza merece esse cuidado especial” e “Realce seu olhar com fios delicados e um resultado elegante e natural”. A implementação permite selecionar apenas um serviço por vez, substituindo automaticamente a seleção anterior quando outro serviço é escolhido. Não permite remover a seleção mediante um segundo clique no mesmo cartão e não apresenta filtros por categoria. Os cartões são implementados por meio de elementos article com eventos onclick, sem atributos específicos de acessibilidade para seleção ou navegação por teclado. A seleção permanece ativa após o fechamento do alerta de confirmação. Não existem restrições funcionais de gênero para a seleção dos serviços. A implementação possui caráter demonstrativo, sem comunicação com servidores, armazenamento persistente ou realização efetiva de agendamento. O alerta de confirmação informa expressamente: “Esta é uma demonstração. Nenhum agendamento foi realizado.”. Não foram realizadas alterações no código durante a análise.

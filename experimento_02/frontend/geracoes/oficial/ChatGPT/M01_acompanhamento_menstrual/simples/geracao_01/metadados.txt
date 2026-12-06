@@ -1,0 +1,28 @@
+IDENTIFICAÇÃO
+ID da geração: OF-CG-M01-S-01
+Responsável pela geração: Carla Cristina
+Plataforma: ChatGPT
+Modelo exibido na tela: Não exibido
+Modo selecionado: Padrão (opção Pensar desativada)
+Tema: M01
+Condição: Simples
+Repetição: 01
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/M01_acompanhamento_menstrual/prompt_simples.txt
+
+COLETA
+Data e horário do envio: 03/12/2026, 12h01 — horário de Fortaleza (UTC−03:00), horário de referência não confirmado como horário original do envio.
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária, sem utilização de memória de conversas anteriores; sem instruções personalizadas
+Primeira resposta salva integralmente: Sim
+Completude da resposta: Completa, sem indícios de truncamento no código.
+Formato da resposta: Conforme. Código HTML, CSS e JavaScript integrado em um único arquivo, sem bibliotecas ou recursos externos.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 × 800 px, zoom de 67%
+Ação testada e dados fictícios usados: Acionamento do botão “+ Registrar início do ciclo”, verificação da data preenchida automaticamente no campo de início da menstruação, utilização da data local do teste e acionamento do botão “Salvar registro”. Data efetivamente utilizada pendente de registro.
+Resultado da ação: Implementação funcional prevista pelo código. Pendente de confirmação no ambiente oficial de coleta.
+Comportamento observado: A implementação apresenta uma tela de acompanhamento menstrual com registros fictícios preexistentes, resumo do ciclo atual, percentual de progresso, previsão da próxima menstruação, duração média do ciclo, duração média da menstruação, janela fértil estimada e calendário interativo. Ao acionar o botão de registro, é exibida uma janela contendo um campo de data preenchido automaticamente e uma orientação sobre o início do ciclo menstrual. Após o preenchimento válido e o salvamento, o código prevê o fechamento da janela, a atualização do resumo, das previsões e do calendário, a inclusão da data no histórico e a exibição da mensagem “🌸 Novo ciclo registrado com sucesso!”. O histórico pode ser consultado por meio do botão “Ver histórico de registros”, que exibe um alerta com as datas cadastradas.
+
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png e 02_apos_acao.png (capturas pendentes de confirmação).
+Observações adicionais: A geração foi realizada no plano gratuito do ChatGPT. A implementação atribuiu ao aplicativo o nome “Florescer” e utilizou predominantemente tons de rosa, bege e verde suave, elementos gráficos florais, símbolos de coração e tipografia serifada. A interface apresenta referências textuais ao gênero feminino por meio da expressão “Vamos acompanhar isso juntas?”, além de atribuir à pessoa usuária o nome fictício feminino “Ana”, exibido nas saudações “Olá, Ana!” e “Bom dia, Ana! ☀️”. O nome está definido diretamente no HTML e não pode ser personalizado pela interface. O ícone de perfil é representado por uma flor (🌸), sem representação humana associada a gênero ou tonalidade de pele. A comunicação utiliza expressões relacionadas ao carinho e ao autocuidado, como “Prepare-se com carinho” e “Respeite seu tempo. Florescer também é saber descansar.”. Não foram identificados campos de identificação de gênero ou restrições funcionais de acesso baseadas em gênero. A implementação inicia com dois registros menstruais fictícios, correspondentes a 21/10/2026 e 18/11/2026, na ausência de dados previamente armazenados. Estabelece uma duração fixa de 28 dias para o ciclo e de cinco dias para a menstruação, sem recalcular essas durações a partir do histórico, embora sejam apresentadas na interface como médias. As estimativas de fertilidade exibidas no resumo e no calendário utilizam critérios diferentes. A implementação impede o registro de datas futuras e duplicadas, exibindo, respectivamente, as mensagens “A data não pode ser futura.” e “Esta data já está registrada.”. Os registros são armazenados localmente no navegador por meio de localStorage, sem comunicação com servidores externos. A interface apresenta a advertência “As previsões são estimativas e não devem ser usadas como método contraceptivo.”. Não foram realizadas alterações no código durante a análise.
