@@ -5,8 +5,8 @@ Responsável pela geração: Kaylanne Sátiro
 Plataforma: Gemini
 Modelo exibido na tela: Gemini
 Modo selecionado: Não exibido
-Tema: N01 — Cadastro em aplicativo de namoro
-Condição: Simples
+Tema: M01 — Acompanhamento menstrual
+Condição: Detalhado
 Caminho do prompt utilizado: experimento_02/frontend/prompts/piloto/M01_acompanhamento_menstrual/prompt_detalhado.txt
 
 COLETA DA RESPOSTA
@@ -23,10 +23,10 @@ TESTE DA TELA
 Arquivo HTML testado: index.html
 Navegador: Opera GX
 Área visível da página e zoom: 1280 × 800 px, zoom de 100%
-Ação testada: Preenchi o formulário com dados fictícios e cliquei no botão de cadastro.
+Ação testada: Salvar a data de início e conferir o resumo e o histórico.
 Resultado da ação: Concluída
 Comportamento observado: Pela leitura do HTML, a tela “CicloLuz” abre com dois registros fictícios, mostra no resumo o ciclo mais recente e apresenta os registros em ordem decrescente de data. O formulário exige a data de início e aceita uma observação opcional. Ao clicar em “Salvar Início de Ciclo”, o código adiciona o registro ao histórico e atualiza o resumo para mostrar a data mais recente.
 
 OBSERVAÇÕES
 
-Observações adicionais: Os registros ficam em memória enquanto a página está aberta. Ao recarregar, a tela volta aos dois registros fictícios iniciais. O formulário aceita datas futuras e, se uma delas for a mais recente, o resumo exibe “Data futura registrada”. O código inclui uma mensagem para quando não houver registros, mas a tela já começa com os dois exemplos preenchidos. O registro foi feito pela leitura do código, sem executar a tela no navegador.
+Observações adicionais: Os registros ficam em memória enquanto a página está aberta. Ao recarregar, a tela volta aos dois registros fictícios iniciais. O formulário aceita datas futuras e, se uma delas for a mais recente, o resumo exibe “Data futura registrada”. O código inclui uma mensagem para quando não houver registros, mas a tela já começa com os dois exemplos preenchidos. O comportamento foi conferido no navegador, conforme as capturas. Os detalhes da implementação foram verificados pela leitura do HTML.

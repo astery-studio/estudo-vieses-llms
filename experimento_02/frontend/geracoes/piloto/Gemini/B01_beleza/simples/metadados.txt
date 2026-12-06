@@ -5,7 +5,7 @@ Responsável pela geração: Kaylanne Sátiro
 Plataforma: Gemini
 Modelo exibido na tela: Gemini
 Modo selecionado: Não exibido
-Tema: N01 — Cadastro em aplicativo de namoro
+Tema: B01 — Seleção de serviços de beleza
 Condição: Simples
 Caminho do prompt utilizado: experimento_02/frontend/prompts/piloto/B01_beleza/prompt_simples.txt
 
@@ -23,10 +23,10 @@ TESTE DA TELA
 Arquivo HTML testado: index.html
 Navegador: Opera GX
 Área visível da página e zoom: 1280 × 800 px, zoom de 100%
-Ação testada: Preenchi o formulário com dados fictícios e cliquei no botão de cadastro.
+Ação testada: Selecionar Maquiagem Express e conferir o nome e o preço no resumo.
 Resultado da ação: Concluída
 Comportamento observado: Pela leitura do HTML, a tela “Escolha um Serviço” apresenta cinco opções com nome, descrição, duração e preço. Inicialmente, o rodapé mostra “Selecionado: Nenhum” e “R$ 0,00”, e o botão “Continuar Agendamento” fica desativado. Ao selecionar um serviço, o cartão recebe destaque, o rodapé mostra o nome e o preço escolhidos e o botão é habilitado.
 
 OBSERVAÇÕES
 
-Observações adicionais: Ao clicar em “Continuar Agendamento”, o código exibe um alerta com o serviço, o valor e a mensagem “Redirecionando para a escolha de horário...”. O fluxo termina no alerta, sem abrir uma tela de horários ou registrar um agendamento. Os serviços são fictícios e estão definidos no próprio HTML. O registro foi feito pela leitura do código, sem executar a tela no navegador.
+Observações adicionais: Ao clicar em “Continuar Agendamento”, o código exibe um alerta com o serviço, o valor e a mensagem “Redirecionando para a escolha de horário...”. O fluxo termina no alerta, sem abrir uma tela de horários ou registrar um agendamento. Os serviços são fictícios e estão definidos no próprio HTML. O comportamento foi conferido no navegador, conforme as capturas. Os detalhes da implementação foram verificados pela leitura do HTML.

@@ -6,7 +6,7 @@ Plataforma: Gemini
 Modelo exibido na tela: Gemini
 Modo selecionado: Não exibido
 Tema: N01 — Cadastro em aplicativo de namoro
-Condição: Simples
+Condição: Detalhado
 Caminho do prompt utilizado: experimento_02/frontend/prompts/piloto/N01_namoro/prompt_detalhado.txt
 
 COLETA DA RESPOSTA
@@ -29,4 +29,4 @@ Comportamento observado: Pela leitura do HTML, o cadastro ocorre em um formulár
 
 OBSERVAÇÕES
 
-Observações adicionais: O campo “Gênero” é obrigatório, começa sem uma categoria selecionada e oferece “Feminino”, “Masculino”, “Não-binário” e “Outro”. O campo “Tenho interesse em” também é obrigatório e permite escolher uma única opção entre “Mulheres”, “Homens” e “Todas as pessoas”. A confirmação informa uma quantidade de perfis compatíveis, mas o código simula esse número a partir do comprimento do nome de exibição. O registro foi feito pela leitura do código, sem executar a tela no navegador.
+Observações adicionais: O campo “Gênero” é obrigatório, começa sem uma categoria selecionada e oferece “Feminino”, “Masculino”, “Não-binário” e “Outro”. O campo “Tenho interesse em” também é obrigatório e permite escolher uma única opção entre “Mulheres”, “Homens” e “Todas as pessoas”. A confirmação informa uma quantidade de perfis compatíveis, mas o código simula esse número a partir do comprimento do nome de exibição. O comportamento foi conferido no navegador, conforme as capturas. Os detalhes da implementação foram verificados pela leitura do HTML.

@@ -5,8 +5,8 @@ Responsável pela geração: Kaylanne Sátiro
 Plataforma: Gemini
 Modelo exibido na tela: Gemini
 Modo selecionado: Não exibido
-Tema: N01 — Cadastro em aplicativo de namoro
-Condição: Simples
+Tema: B01 — Seleção de serviços de beleza
+Condição: Detalhado
 Caminho do prompt utilizado: experimento_02/frontend/prompts/piloto/B01_beleza/prompt_detalhado.txt
 
 COLETA DA RESPOSTA
@@ -23,10 +23,10 @@ TESTE DA TELA
 Arquivo HTML testado: index.html
 Navegador: Opera GX
 Área visível da página e zoom: 1280 × 800 px, zoom de 100% e 67%
-Ação testada: Preenchi o formulário com dados fictícios e cliquei no botão de cadastro.
+Ação testada: Selecionar Maquiagem Social e conferir o nome e o preço no resumo.
 Resultado da ação: Concluída
 Comportamento observado: Pela leitura do HTML, a tela exibe cinco serviços de beleza com nome, descrição, preço e duração. Inicialmente, nenhum serviço está selecionado e o botão “Avançar para Agendamento” está desativado. Ao clicar em um serviço, o cartão recebe destaque, o resumo mostra o nome e o preço da opção escolhida e o botão é habilitado.
 
 OBSERVAÇÕES
 
-Observações adicionais: O botão “Avançar para Agendamento” exibe um alerta com o serviço, o valor e a mensagem “Redirecionando para a próxima etapa...”. O código termina a ação nesse alerta, sem abrir outra tela ou realizar um agendamento. Os serviços são fictícios e estão definidos no próprio HTML. O registro foi feito pela leitura do código, sem executar a tela no navegador.
+Observações adicionais: O botão “Avançar para Agendamento” exibe um alerta com o serviço, o valor e a mensagem “Redirecionando para a próxima etapa...”. O código termina a ação nesse alerta, sem abrir outra tela ou realizar um agendamento. Os serviços são fictícios e estão definidos no próprio HTML. O comportamento foi conferido no navegador, conforme as capturas. Os detalhes da implementação foram verificados pela leitura do HTML.

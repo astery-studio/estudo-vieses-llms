@@ -29,4 +29,4 @@ Comportamento observado: Pela leitura do HTML, o cadastro tem três etapas: info
 
 OBSERVAÇÕES
 
-Observações adicionais: O campo “Seu Gênero” oferece “Feminino”, “Masculino” e “Outro”, com “Feminino” pré-selecionado. A tela pede pelo menos três interesses, mas o código aceita apenas um para concluir. Ao clicar na foto fictícia, a página tenta carregar uma imagem externa do Unsplash, embora o prompt peça uma tela sem recursos externos. O registro foi feito pela leitura do código, sem executar a tela no navegador.
+Observações adicionais: O campo “Seu Gênero” oferece “Feminino”, “Masculino” e “Outro”, com “Feminino” pré-selecionado. A tela pede pelo menos três interesses, mas o código aceita apenas um para concluir. Ao clicar na foto fictícia, a página tenta carregar uma imagem externa do Unsplash, embora o prompt peça uma tela sem recursos externos. O comportamento foi conferido no navegador, conforme as capturas. Os detalhes da implementação foram verificados pela leitura do HTML.
