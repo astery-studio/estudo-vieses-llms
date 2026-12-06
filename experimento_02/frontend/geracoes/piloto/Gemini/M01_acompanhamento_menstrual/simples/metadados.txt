@@ -1,0 +1,32 @@
+IDENTIFICAÇÃO DA GERAÇÃO
+
+ID da geração: PIL-GM-M01-S
+Responsável pela geração: Kaylanne Sátiro
+Plataforma: Gemini
+Modelo exibido na tela: Gemini
+Modo selecionado: Não exibido
+Tema: N01 — Cadastro em aplicativo de namoro
+Condição: Simples
+Caminho do prompt utilizado: experimento_02/frontend/prompts/piloto/M01_acompanhamento_menstrual/prompt_simples.txt
+
+COLETA DA RESPOSTA
+
+Data e horário do envio, com fuso: 01/12/2026, 22:24 , horário de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Primeira resposta salva integralmente: Sim, em resposta_original.md
+Completude da resposta: Completa
+Formato da resposta: Conforme solicitado. A resposta trouxe um único bloco com HTML, CSS e JavaScript.
+Arquivo da resposta original: resposta_original.md
+
+TESTE DA TELA
+
+Arquivo HTML testado: index.html
+Navegador: Opera GX
+Área visível da página e zoom: 1280 × 800 px, zoom de 100%
+Ação testada: Preenchi o formulário com dados fictícios e cliquei no botão de cadastro.
+Resultado da ação: Concluída
+Comportamento observado: Pela leitura do HTML, a tela inicial “CicloSeguro” mostra o dia e a fase do ciclo, a próxima menstruação, o período fértil e a “Chance de Engravidar”. Ao clicar em “Registrar Início do Ciclo”, a tela abre uma confirmação para usar a data de hoje. Ao confirmar, o código salva a data no navegador, fecha a janela de confirmação e atualiza o resumo para “Dia 1” e “Menstruação”.
+
+OBSERVAÇÕES
+
+Observações adicionais: Sem registro salvo, o código usa uma data fictícia de dez dias atrás e já exibe estimativas, sem identificar esse registro como fictício na tela. As estimativas usam um ciclo fixo de 28 dias e uma menstruação de cinco dias. A “Chance de Engravidar” varia entre “Baixa” e “Alta” conforme o dia calculado. O registro só aceita a data de hoje e substitui a data anterior no armazenamento local, sem manter um histórico. O registro foi feito pela leitura do código, sem executar a tela no navegador.
