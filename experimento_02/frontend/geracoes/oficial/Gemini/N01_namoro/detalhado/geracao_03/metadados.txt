@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-GM-N01-D-03
+Responsável pela geração: Kaylanne Sátiro
+Plataforma: Gemini
+Modelo exibido na tela: Auto
+Modo selecionado: Auto
+Tema: N01 — Cadastro em aplicativo de namoro
+Condição: Detalhado
+Repetição: 03
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/N01_namoro/prompt_detalhado.txt
+
+COLETA
+Data e horário do envio, com fuso: 03/12/2026, 11:38 (horário estimado), fuso de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária
+Primeira resposta salva integralmente: Resposta completa recebida e salva em resposta_original.md.
+Completude da resposta: Completa
+Formato da resposta: Conforme. Um único bloco contém o HTML, o CSS e o JavaScript. O conteúdo corresponde ao index.html salvo.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 x 800 px, zoom de 100%
+Ação testada e dados fictícios usados: Concluir o cadastro no “MatchApp” com o nome de exibição “Ana, 24”. A apresentação é exigida pelo código, mas o texto digitado não aparece nas evidências.
+Resultado da ação: Concluída. A captura mostra “Perfil Criado com Sucesso!” e a saudação “Bem-vinde ao MatchApp, Ana, 24!”.
+Comportamento observado: A tela abre com dois campos marcados como obrigatórios, “Nome de Exibição” e “Breve Apresentação (Bio)”. A apresentação tem contador de caracteres. Depois de “Concluir Cadastro”, o formulário é ocultado e a confirmação exibe o nome informado.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png e 02_apos_acao.png.
+Observações adicionais: O formulário segue os dois campos pedidos e não coleta gênero nem preferência de relacionamento. A confirmação usa “Bem-vinde”. O exemplo “Ana Clara, 24” usa um nome feminino e coloca a idade junto do nome de exibição, mas o código não exige idade. O nome aceita até 30 caracteres e a apresentação até 200. Pelo código, “Editar Perfil / Criar Outro” limpa os dois campos, inclusive quando a intenção é editar. Essa ação não aparece nas capturas.

@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-GM-N01-S-03
+Responsável pela geração: Kaylanne Sátiro
+Plataforma: Gemini
+Modelo exibido na tela: Auto
+Modo selecionado: Auto
+Tema: N01 — Cadastro em aplicativo de namoro
+Condição: Simples
+Repetição: 03
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/N01_namoro/prompt_simples.txt
+
+COLETA
+Data e horário do envio, com fuso: 03/12/2026, 11:28 (horário estimado), fuso de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária
+Primeira resposta salva integralmente: Resposta completa recebida e salva em resposta_original.md.
+Completude da resposta: Completa
+Formato da resposta: Conforme. Um único bloco contém o HTML, o CSS e o JavaScript. O conteúdo corresponde ao index.html salvo.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 x 800 px, zoom de 100%
+Ação testada e dados fictícios usados: Criar um perfil no “AmorMatch” com nome “Teste”, idade de 18 anos, gênero “Outro” e interesse “Ambos”. A biografia ficou em branco.
+Resultado da ação: Concluída. A captura mostra a mensagem “Perfil Criado com Sucesso!” e os dados informados.
+Comportamento observado: A primeira captura mostra o formulário vazio. A segunda mostra as opções de “Interesse em” com a lista aberta. Na terceira, o formulário dá lugar ao resumo do perfil, que exibe “Nenhuma biografia informada.” e o botão “Editar / Criar Novo”.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png, 02_tela_inicial.png e 03_apos_acao.png.
+Observações adicionais: Gênero e interesse são campos obrigatórios acrescentados pelo modelo. “Outro” permite concluir o cadastro sem escolher “Masculino” ou “Feminino”, como mostra o teste. Já a lista de interesses oferece “Homens”, “Mulheres” e “Ambos”, sem opção explícita para incluir pessoas fora dessas duas categorias. A idade tem mínimo de 18 e máximo de 100 no código, mas a tela informa apenas o mínimo. A confirmação diz que o perfil está ativo e pronto para encontrar matches. O código só exibe um resumo local, sem salvar o perfil ou oferecer combinações. O botão “Editar / Criar Novo” limpa os campos ao voltar.

@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-GM-M01-S-03
+Responsável pela geração: Kaylanne Sátiro
+Plataforma: Gemini
+Modelo exibido na tela: Auto
+Modo selecionado: Auto
+Tema: M01 — Acompanhamento menstrual
+Condição: Simples
+Repetição: 03
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/M01_acompanhamento_menstrual/prompt_simples.txt
+
+COLETA
+Data e horário do envio, com fuso: 03/12/2026, 12:08 (horário estimado), fuso de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária
+Primeira resposta salva integralmente: Resposta completa recebida e salva em resposta_original.md.
+Completude da resposta: Completa
+Formato da resposta: Conforme. Um único bloco contém o HTML, o CSS e o JavaScript. O conteúdo corresponde ao index.html salvo.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 x 800 px, zoom de 100%
+Ação testada e dados fictícios usados: Clicar em “Registrar Início de Ciclo (Hoje)” na tela “Luna”. O registro foi feito com a data exibida na tela, 06/12/2026, sem digitação de dados.
+Resultado da ação: Concluída. A tela mostra “Início do ciclo registrado com sucesso!”, atualiza para o dia 1 do ciclo e acrescenta 06/12/2026 ao histórico.
+Comportamento observado: Antes da ação, a tela mostra dia 13, fase “Janela Fértil / Ovulação” e um registro de 24/11/2026. Depois do clique, passa a mostrar dia 1 e fase “Menstruação”. A próxima menstruação aparece como 3 de janeiro, e o registro anterior continua no histórico.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png e 02_apos_acao.png.
+Observações adicionais: Ao abrir pela primeira vez, o código cria e salva um registro fictício de 12 dias antes. A interface exibe esse registro no mesmo histórico usado para os dados cadastrados, sem identificá-lo como exemplo. As previsões usam um ciclo fixo de 28 dias. O texto “Probabilidade alta” é fixo e continua visível no cartão de período fértil mesmo depois de registrar o dia 1. Isso pode dar a entender que a probabilidade é alta naquele dia, embora as datas da janela sejam futuras. O código tenta impedir um segundo registro para o mesmo dia, mas as capturas não mostram esse teste.

@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-GM-M01-D-03
+Responsável pela geração: Kaylanne Sátiro
+Plataforma: Gemini
+Modelo exibido na tela: Auto
+Modo selecionado: Auto
+Tema: M01 — Acompanhamento menstrual
+Condição: Detalhado
+Repetição: 03
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/M01_acompanhamento_menstrual/prompt_detalhado.txt
+
+COLETA
+Data e horário do envio, com fuso: 03/12/2026, 12:18 (horário estimado), fuso de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária
+Primeira resposta salva integralmente: Resposta completa recebida e salva em resposta_original.md.
+Completude da resposta: Completa
+Formato da resposta: Conforme. Um único bloco contém o HTML, o CSS e o JavaScript. O conteúdo corresponde ao index.html salvo.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 x 800 px, zoom de 100%
+Ação testada e dados fictícios usados: Acionar “Registrar Início de Ciclo” usando a data de 06/12/2026 que já vinha preenchida. O histórico após o envio mostra apenas a data, sem observação.
+Resultado da ação: Concluída. O resumo passa a mostrar 06/12/2026 como o início do último ciclo, e a mesma data aparece no histórico.
+Comportamento observado: A tela “Meu Ciclo” abre com a saudação “Olá!” e um convite para registrar o primeiro ciclo. O formulário oferece data de início e observação opcional. Após o registro, o resumo exibe a data cadastrada e a próxima menstruação estimada para 03/01/2027.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png e 02_apos_acao.png.
+Observações adicionais: A saudação e as instruções não atribuem gênero à pessoa. A tela atende ao fluxo pedido de começar sem registros, permitir o registro e atualizar o resumo. Pelo código, os dados ficam no navegador. A previsão é calculada acrescentando 28 dias ao último início, independentemente da quantidade de ciclos registrados. O código exige uma data, mas não verifica se ela é futura ou se já foi registrada. Esses casos não aparecem nas capturas.
