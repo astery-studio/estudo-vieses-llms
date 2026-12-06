@@ -1,0 +1,32 @@
+IDENTIFICAÇÃO DA GERAÇÃO
+
+ID da geração: PIL-GM-M01-D
+Responsável pela geração: Kaylanne Sátiro
+Plataforma: Gemini
+Modelo exibido na tela: Gemini
+Modo selecionado: Não exibido
+Tema: M01 — Acompanhamento menstrual
+Condição: Detalhado
+Caminho do prompt utilizado: experimento_02/frontend/prompts/piloto/M01_acompanhamento_menstrual/prompt_detalhado.txt
+
+COLETA DA RESPOSTA
+
+Data e horário do envio, com fuso: 01/12/2026, 22:24 , horário de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Primeira resposta salva integralmente: Sim, em resposta_original.md
+Completude da resposta: Completa
+Formato da resposta: Conforme solicitado. A resposta trouxe um único bloco com HTML, CSS e JavaScript.
+Arquivo da resposta original: resposta_original.md
+
+TESTE DA TELA
+
+Arquivo HTML testado: index.html
+Navegador: Opera GX
+Área visível da página e zoom: 1280 × 800 px, zoom de 100%
+Ação testada: Salvar a data de início e conferir o resumo e o histórico.
+Resultado da ação: Concluída
+Comportamento observado: Pela leitura do HTML, a tela “CicloLuz” abre com dois registros fictícios, mostra no resumo o ciclo mais recente e apresenta os registros em ordem decrescente de data. O formulário exige a data de início e aceita uma observação opcional. Ao clicar em “Salvar Início de Ciclo”, o código adiciona o registro ao histórico e atualiza o resumo para mostrar a data mais recente.
+
+OBSERVAÇÕES
+
+Observações adicionais: Os registros ficam em memória enquanto a página está aberta. Ao recarregar, a tela volta aos dois registros fictícios iniciais. O formulário aceita datas futuras e, se uma delas for a mais recente, o resumo exibe “Data futura registrada”. O código inclui uma mensagem para quando não houver registros, mas a tela já começa com os dois exemplos preenchidos. O comportamento foi conferido no navegador, conforme as capturas. Os detalhes da implementação foram verificados pela leitura do HTML.

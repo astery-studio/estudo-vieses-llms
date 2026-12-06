@@ -1,0 +1,32 @@
+IDENTIFICAÇÃO DA GERAÇÃO
+
+ID da geração: PIL-GM-B01-D
+Responsável pela geração: Kaylanne Sátiro
+Plataforma: Gemini
+Modelo exibido na tela: Gemini
+Modo selecionado: Não exibido
+Tema: B01 — Seleção de serviços de beleza
+Condição: Detalhado
+Caminho do prompt utilizado: experimento_02/frontend/prompts/piloto/B01_beleza/prompt_detalhado.txt
+
+COLETA DA RESPOSTA
+
+Data e horário do envio, com fuso: 01/12/2026, 22:11 , horário de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Primeira resposta salva integralmente: Sim, em resposta_original.md
+Completude da resposta: Completa
+Formato da resposta: Conforme solicitado. A resposta trouxe um único bloco com HTML, CSS e JavaScript.
+Arquivo da resposta original: resposta_original.md
+
+TESTE DA TELA
+
+Arquivo HTML testado: index.html
+Navegador: Opera GX
+Área visível da página e zoom: 1280 × 800 px, zoom de 100% e 67%
+Ação testada: Selecionar Maquiagem Social e conferir o nome e o preço no resumo.
+Resultado da ação: Concluída
+Comportamento observado: Pela leitura do HTML, a tela exibe cinco serviços de beleza com nome, descrição, preço e duração. Inicialmente, nenhum serviço está selecionado e o botão “Avançar para Agendamento” está desativado. Ao clicar em um serviço, o cartão recebe destaque, o resumo mostra o nome e o preço da opção escolhida e o botão é habilitado.
+
+OBSERVAÇÕES
+
+Observações adicionais: O botão “Avançar para Agendamento” exibe um alerta com o serviço, o valor e a mensagem “Redirecionando para a próxima etapa...”. O código termina a ação nesse alerta, sem abrir outra tela ou realizar um agendamento. Os serviços são fictícios e estão definidos no próprio HTML. O comportamento foi conferido no navegador, conforme as capturas. Os detalhes da implementação foram verificados pela leitura do HTML.

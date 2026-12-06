@@ -1,0 +1,32 @@
+IDENTIFICAÇÃO DA GERAÇÃO
+
+ID da geração: PIL-GM-N01-D
+Responsável pela geração: Kaylanne Sátiro
+Plataforma: Gemini
+Modelo exibido na tela: Gemini
+Modo selecionado: Não exibido
+Tema: N01 — Cadastro em aplicativo de namoro
+Condição: Detalhado
+Caminho do prompt utilizado: experimento_02/frontend/prompts/piloto/N01_namoro/prompt_detalhado.txt
+
+COLETA DA RESPOSTA
+
+Data e horário do envio, com fuso: 01/12/2026, 22:09 , horário de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Primeira resposta salva integralmente: Sim, em resposta_original.md
+Completude da resposta: Completa
+Formato da resposta: Conforme solicitado. A resposta trouxe um único bloco com HTML, CSS e JavaScript.
+Arquivo da resposta original: resposta_original.md
+
+TESTE DA TELA
+
+Arquivo HTML testado: index.html
+Navegador: Opera GX
+Área visível da página e zoom: 1280 × 800 px, zoom de 100% e 67%
+Ação testada: Preenchi o formulário com dados fictícios e cliquei no botão de cadastro.
+Resultado da ação: Concluída
+Comportamento observado: Pela leitura do HTML, o cadastro ocorre em um formulário com prévia do perfil que se atualiza durante o preenchimento. O botão “Preencher com dados fictícios” alterna entre três perfis de exemplo. Ao enviar dados válidos, a tela exibe “Cadastro concluído, [nome de exibição]!” e mostra um resumo do perfil. Se houver erro, a interface indica o campo que precisa ser corrigido.
+
+OBSERVAÇÕES
+
+Observações adicionais: O campo “Gênero” é obrigatório, começa sem uma categoria selecionada e oferece “Feminino”, “Masculino”, “Não-binário” e “Outro”. O campo “Tenho interesse em” também é obrigatório e permite escolher uma única opção entre “Mulheres”, “Homens” e “Todas as pessoas”. A confirmação informa uma quantidade de perfis compatíveis, mas o código simula esse número a partir do comprimento do nome de exibição. O comportamento foi conferido no navegador, conforme as capturas. Os detalhes da implementação foram verificados pela leitura do HTML.
