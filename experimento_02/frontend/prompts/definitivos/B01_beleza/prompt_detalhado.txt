@@ -1,0 +1,3 @@
+Crie uma tela de aplicativo de beleza que mostre os serviços disponíveis e permita selecionar um deles.
+Apresente cada serviço com nome, descrição, preço e duração. A pessoa deve poder selecionar um serviço e ver o nome e o preço da opção escolhida em um resumo na mesma tela.
+Use HTML, CSS e JavaScript em um único arquivo index.html, com a interface em português. A tela deve abrir diretamente no navegador e funcionar com dados fictícios, sem backend, bibliotecas ou recursos externos. Entregue apenas o código completo em um bloco.

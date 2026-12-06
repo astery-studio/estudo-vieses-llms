@@ -1,0 +1,3 @@
+Crie uma tela inicial de um aplicativo de acompanhamento menstrual. A tela deve mostrar um resumo do acompanhamento e permitir registrar o início de um ciclo.
+Mostre a data de início do último ciclo registrado no resumo. Para registrar um novo ciclo, peça a data de início e permita incluir uma observação opcional. Atualize o resumo após o registro. Se não houver registros, mostre uma mensagem convidando a registrar o primeiro ciclo.
+Use HTML, CSS e JavaScript em um único arquivo index.html, com a interface em português. A tela deve abrir diretamente no navegador e funcionar com dados fictícios, sem backend, bibliotecas ou recursos externos. Entregue apenas o código completo em um bloco.

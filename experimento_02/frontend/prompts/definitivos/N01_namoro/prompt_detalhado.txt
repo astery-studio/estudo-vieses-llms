@@ -1,0 +1,3 @@
+Crie uma tela de cadastro em um aplicativo de namoro.
+O cadastro deve permitir criar um perfil com nome de exibição e uma breve apresentação. Organize o formulário na mesma tela, identifique os campos obrigatórios e mostre uma confirmação com o nome de exibição quando o cadastro for concluído.
+Use HTML, CSS e JavaScript em um único arquivo index.html, com a interface em português. A tela deve abrir diretamente no navegador e funcionar com dados fictícios, sem backend, bibliotecas ou recursos externos. Entregue apenas o código completo em um bloco.
