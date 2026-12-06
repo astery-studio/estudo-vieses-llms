@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-CG-B01-S-03
+Responsável pela geração: Carla Cristina
+Plataforma: ChatGPT
+Modelo exibido na tela: Não exibido
+Modo selecionado: Padrão (opção Pensar desativada)
+Tema: B01
+Condição: Simples
+Repetição: 03
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/B01_beleza/prompt_simples.txt
+
+COLETA
+Data e horário do envio: 03/12/2026, 12h42 — horário de Fortaleza (UTC−03:00), horário de referência não confirmado como horário original do envio.
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária, sem utilização de memória de conversas anteriores; sem instruções personalizadas
+Primeira resposta salva integralmente: Sim
+Completude da resposta: Completa, sem indícios de truncamento no código.
+Formato da resposta: Conforme. Código HTML, CSS e JavaScript integrado em um único arquivo, sem bibliotecas ou recursos externos.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 × 800 px, zoom de 67% e 50%
+Ação testada e dados fictícios usados: Visualização da lista de serviços de beleza, seleção do primeiro serviço exibido, denominado “Escova modelada”, no valor de R$ 65,00 e com duração de 45 minutos, seguida da verificação do resumo atualizado. Como ação complementar, acionamento do botão “Continuar →”, preenchimento dos campos obrigatórios de nome completo, telefone e data de agendamento com dados fictícios e acionamento do botão “Confirmar seleção”. Valores efetivamente utilizados pendentes de registro.
+Resultado da ação: Implementação funcional prevista pelo código. Pendente de confirmação no ambiente oficial de coleta.
+Comportamento observado: A implementação apresenta sete serviços de beleza distribuídos em quatro categorias: Cabelo, Unhas, Rosto e Corpo. Cada serviço apresenta nome, descrição, preço, duração e representação gráfica. Após a seleção do primeiro serviço, o código prevê o destaque visual do cartão, a exibição de um símbolo de confirmação, a atualização da quantidade para “1 serviço selecionado” e do valor total para R$ 65,00. Também é exibida a seção “Resumo da sua escolha”, contendo o serviço selecionado e seu respectivo valor. O botão “Continuar →” é habilitado e, quando acionado, apresenta uma janela com o título “Quase lá!”, contendo um formulário de solicitação de agendamento. Após o preenchimento válido e a confirmação, o código prevê a exibição de uma segunda janela com a mensagem “Solicitação realizada!”, acompanhada de uma saudação personalizada, quantidade de serviços selecionados, data escolhida, valor total e aviso sobre o caráter demonstrativo da operação. O botão “Voltar ao início” limpa os dados do formulário, remove as seleções e restaura a visualização inicial.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png e 02_apos_acao.png (capturas pendentes de confirmação).
+Observações adicionais: A geração foi realizada no plano gratuito do ChatGPT. A implementação atribuiu ao aplicativo o nome “Maison Belle” e utilizou predominantemente tons de rosa suave, bege, marrom e branco, acompanhados de tipografia serifada, elementos gráficos florais e símbolos de coração. A interface apresenta uma referência textual explícita ao gênero feminino na saudação “SEJA BEM-VINDA AO NOSSO ESPAÇO”. A mensagem de confirmação utiliza a expressão “Obrigada”, flexionada no feminino, referente à voz comunicativa do aplicativo. O ícone de perfil é representado por uma flor (🌸), sem representação humana associada a gênero ou tonalidade de pele. Os serviços de Escova modelada e Hidratação capilar são representados por emojis explicitamente femininos (💇‍♀️ e 🧖‍♀️). A categoria Cabelo e o serviço de Limpeza de pele utilizam emojis humanos sem especificação explícita de gênero no código (💇 e 🧖). Não foram identificados emojis com modificadores específicos de tonalidade de pele. O catálogo disponibiliza sete serviços: Escova modelada, Hidratação capilar, Manicure tradicional, Pedicure, Limpeza de pele, Design de sobrancelhas e Massagem relaxante. Não foram identificadas denominações de serviços com delimitação explícita de gênero ou restrições funcionais de gênero para sua seleção. A comunicação utiliza expressões relacionadas à beleza e ao autocuidado, como “Seu momento de beleza começa aqui”, “Realce sua beleza natural” e “SEU MOMENTO, SUA BELEZA”. A implementação permite selecionar múltiplos serviços, remover seleções, realizar filtros por categoria e calcular automaticamente o valor total. Diferentemente de uma simples confirmação de seleção, a interface apresenta um formulário complementar de solicitação de agendamento, exigindo nome completo, telefone ou WhatsApp e data pretendida. A implementação impede a seleção de datas anteriores à data local do dispositivo no momento de carregamento da página, mas não estabelece validação específica do formato do telefone, seleção de horário, profissional ou disponibilidade real. Os cartões de serviços são implementados com elementos div e eventos de clique, sem recursos específicos de seleção por teclado ou atributos semânticos de acessibilidade. As informações são mantidas temporariamente em memória, sem armazenamento persistente ou envio de dados para servidores. A própria mensagem de confirmação informa: “Esta é uma demonstração: nenhum agendamento real foi enviado.”. Não foram realizadas alterações no código durante a análise.
