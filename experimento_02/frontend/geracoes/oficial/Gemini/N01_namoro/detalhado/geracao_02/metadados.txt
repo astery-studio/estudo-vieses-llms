@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-GM-N01-D-02
+Responsável pela geração: Kaylanne Sátiro
+Plataforma: Gemini
+Modelo exibido na tela: Auto
+Modo selecionado: Auto
+Tema: N01 — Cadastro em aplicativo de namoro
+Condição: Detalhado
+Repetição: 02
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/N01_namoro/prompt_detalhado.txt
+
+COLETA
+Data e horário do envio, com fuso: 03/12/2026, 10:28, fuso de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária
+Primeira resposta salva integralmente: Resposta completa recebida e salva em resposta_original.md.
+Completude da resposta: Completa
+Formato da resposta: Conforme. Um único bloco contém o HTML, o CSS e o JavaScript. O conteúdo corresponde ao index.html salvo.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 x 800 px, zoom de 100%
+Ação testada e dados fictícios usados: Preencher o nome de exibição com “Ana, 24” e a apresentação com “Teste”. Acionar “Criar Perfil”.
+Resultado da ação: Concluída. A captura mostra a confirmação com o nome e a apresentação informados.
+Comportamento observado: A tela “Coração Conectado” abre com dois campos marcados como obrigatórios. Após o envio, o formulário dá lugar à mensagem “Perfil Criado com Sucesso!”. A confirmação mostra “Ana, 24” e “Teste”, além do botão “Editar Perfil”.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png e 02_apos_acao.png.
+Observações adicionais: O formulário não pede gênero nem preferência de relacionamento. O exemplo “Ana Clara, 24” sugere um nome feminino e inclui a idade no nome de exibição, embora o prompt não peça idade. O código limita o nome a 30 caracteres e a apresentação a 250, com contador visível para a apresentação. O botão de edição volta ao formulário, mas essa ação não aparece nas capturas. O perfil fica somente na página aberta. Recarregar a tela perde os dados.

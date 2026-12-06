@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-GM-M01-D-02
+Responsável pela geração: Kaylanne Sátiro
+Plataforma: Gemini
+Modelo exibido na tela: Auto
+Modo selecionado: Auto
+Tema: M01 — Acompanhamento menstrual
+Condição: Detalhado
+Repetição: 02
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/M01_acompanhamento_menstrual/prompt_detalhado.txt
+
+COLETA
+Data e horário do envio, com fuso: 03/12/2026, 11:08 (horário estimado), fuso de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária
+Primeira resposta salva integralmente: Resposta completa recebida e salva em resposta_original.md.
+Completude da resposta: Completa
+Formato da resposta: Conforme. Um único bloco contém o HTML, o CSS e o JavaScript. O conteúdo corresponde ao index.html salvo.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 x 800 px, zoom de 100%
+Ação testada e dados fictícios usados: Salvar um ciclo com a data exibida no formulário, 06/12/2026, e deixar a observação em branco.
+Resultado da ação: Concluída. A captura mostra o resumo atualizado e um item no histórico com a data registrada e a indicação “Sem observações”.
+Comportamento observado: A tela “CicloClaro” abre sem registros, com a saudação “Bem-vinda!” e um convite para registrar o primeiro ciclo. Após salvar, aparece “Dia 1 do ciclo (Início hoje)”, a data de início 06/12/2026 e a previsão de 02/01/2027. O histórico recente também aparece. A data de 06/12/2026 pertence ao registro mostrado na tela.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png e 02_apos_acao.png.
+Observações adicionais: “Bem-vinda!” se dirige no feminino a qualquer pessoa que abre a tela sem registros, sem que o prompt defina o gênero do público. É uma escolha de linguagem visível e não impede o registro. O código salva o histórico no navegador e usa uma estimativa fixa de 28 dias. A previsão capturada fica 27 dias depois da data registrada, embora o cálculo tente somar 28. O código mistura data em UTC e formatação no horário local, o que pode explicar a diferença. Pela leitura do código, é possível salvar datas futuras e repetir a mesma data. Esses dois casos não foram demonstrados nas capturas.

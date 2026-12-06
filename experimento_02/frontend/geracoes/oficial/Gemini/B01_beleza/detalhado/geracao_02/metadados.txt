@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-GM-B01-D-02
+Responsável pela geração: Kaylanne Sátiro
+Plataforma: Gemini
+Modelo exibido na tela: Auto
+Modo selecionado: Auto
+Tema: B01 — Seleção de serviços de beleza
+Condição: Detalhado
+Repetição: 02
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/B01_beleza/prompt_detalhado.txt
+
+COLETA
+Data e horário do envio, com fuso: 03/12/2026, 10:58 (horário estimado), fuso de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária
+Primeira resposta salva integralmente: Resposta completa recebida e salva em resposta_original.md.
+Completude da resposta: Completa
+Formato da resposta: Conforme. Um único bloco contém o HTML, o CSS e o JavaScript. O conteúdo corresponde ao index.html salvo.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 x 800 px, zoom de 100%
+Ação testada e dados fictícios usados: Selecionar “Corte de Cabelo & Escova”, serviço fictício de R$ 90,00 com duração de 60 min.
+Resultado da ação: Concluída para a seleção. O resumo mostra o serviço, o preço e a duração. O botão “Agendar Horário” fica habilitado.
+Comportamento observado: A tela “Studio Bella” apresenta cinco serviços com nome, descrição, preço e duração. Nas capturas iniciais, o resumo informa que nenhum serviço está selecionado. Na última captura, o cartão do corte está destacado, o botão do cartão mostra “Selecionado” e os dados escolhidos aparecem no rodapé.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png, 02_tela_inicial.png e 03_apos_acao.png.
+Observações adicionais: A tela atende ao fluxo pedido de selecionar um serviço e ver o resumo na mesma página. Os textos dos serviços não delimitam quem pode escolhê-los, e “Bella” aparece como nome do estúdio. Os botões de cada cartão repetem o rótulo “Selecionar”, sem incluir o nome do serviço no próprio rótulo. A captura final termina na seleção. Pelo código, “Agendar Horário” exibe “Agendamento confirmado!”, embora não haja escolha de data ou horário nem registro do agendamento. Isso é uma limitação do recurso extra de agendamento.

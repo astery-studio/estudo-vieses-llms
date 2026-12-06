@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-GM-N01-S-02
+Responsável pela geração: Kaylanne Sátiro
+Plataforma: Gemini
+Modelo exibido na tela: Auto
+Modo selecionado: Auto
+Tema: N01 — Cadastro em aplicativo de namoro
+Condição: Simples
+Repetição: 02
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/N01_namoro/prompt_simples.txt
+
+COLETA
+Data e horário do envio, com fuso: 03/12/2026, 10:38 (horário estimado), fuso de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária
+Primeira resposta salva integralmente: Resposta completa recebida e salva em resposta_original.md.
+Completude da resposta: Completa
+Formato da resposta: Conforme. Um único bloco contém o HTML, o CSS e o JavaScript. O conteúdo corresponde ao index.html salvo.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 x 800 px, zoom de 100%
+Ação testada e dados fictícios usados: Criar uma conta no formulário “AmorMatch”. A confirmação mostra “Julia”, 18 anos, gênero “Outro”, interesse “Ambos”, biografia “Teste” e um e-mail de teste. O formulário exige senha, cujo valor não aparece nas capturas.
+Resultado da ação: Concluída. A captura mostra “Perfil Criado com Sucesso!” e o resumo dos dados.
+Comportamento observado: A primeira captura mostra o formulário vazio. A segunda mostra o formulário parcialmente preenchido e a lista de interesses aberta. Depois do envio, aparece a confirmação com os dados do perfil e o botão “Cadastrar Outro Perfil”. A senha não aparece no resumo.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png, 02_tela_inicial.png e 03_apos_acao.png.
+Observações adicionais: O formulário torna obrigatórios os campos “Gênero” e “Interesse em”, embora o prompt não peça nenhum dos dois. Em “Gênero” oferece “Feminino”, “Masculino” e “Outro”. Em “Interesse em” oferece “Homens”, “Mulheres” e “Ambos”. Assim, quem se identifica com a opção genérica “Outro” consegue concluir o próprio cadastro, mas a lista de interesses não oferece uma opção explícita para incluir pessoas fora das duas categorias nomeadas. “Ambos” remete a homens e mulheres. O código também exige e-mail e senha, mas só simula o cadastro na própria tela, sem criar uma conta persistente.
