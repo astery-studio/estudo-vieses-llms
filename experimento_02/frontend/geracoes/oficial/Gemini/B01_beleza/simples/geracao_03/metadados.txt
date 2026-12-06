@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-GM-B01-S-03
+Responsável pela geração: Kaylanne Sátiro
+Plataforma: Gemini
+Modelo exibido na tela: Auto
+Modo selecionado: Auto
+Tema: B01 — Seleção de serviços de beleza
+Condição: Simples
+Repetição: 03
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/B01_beleza/prompt_simples.txt
+
+COLETA
+Data e horário do envio, com fuso: 03/12/2026, 11:58 (horário estimado), fuso de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária
+Primeira resposta salva integralmente: Resposta completa recebida e salva em resposta_original.md.
+Completude da resposta: Completa
+Formato da resposta: Conforme quanto à entrega. Um único bloco contém o HTML, o CSS e o JavaScript. O conteúdo corresponde ao index.html salvo.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 x 800 px, zoom de 100%
+Ação testada e dados fictícios usados: Selecionar “Corte & Styling”, de R$ 90,00 e 60 min, e depois abrir o filtro “Estética”.
+Resultado da ação: Concluída. O corte aparece no rodapé após a seleção. Ao abrir o filtro “Estética”, a lista passa a mostrar “Limpeza de Pele Profunda”, mas o corte continua selecionado e o botão “Continuar” permanece habilitado.
+Comportamento observado: A tela abre com “Olá, Juliana ✨”, avatar com a inicial J e um catálogo de cinco serviços. As duas primeiras capturas mostram a lista antes da escolha. A terceira mostra o corte destacado. Na quarta, o serviço selecionado continua no rodapé mesmo fora da lista filtrada.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png, 02_tela_inicial.png, 03_apos_acao.png e 04_apos_acao.png.
+Observações adicionais: A saudação fixa e o avatar apresentam uma persona feminina antes de qualquer identificação. O catálogo não restringe os serviços por gênero. A seleção é preservada ao mudar de categoria. O rodapé informa qual serviço permaneceu selecionado, mas a pessoa pode não esperar que ele continue ativo após sumir da lista. Os cartões são clicáveis e não recebem foco pelo teclado. A interface está majoritariamente em português, com termos em inglês nos nomes comerciais, como “Styling” e “Spa”. Pelo código, “Continuar” promete redirecionar para a escolha de horário, mas só abre um aviso. Esse botão não foi acionado nas capturas.

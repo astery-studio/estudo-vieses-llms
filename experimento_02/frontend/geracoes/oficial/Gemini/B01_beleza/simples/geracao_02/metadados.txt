@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-GM-B01-S-02
+Responsável pela geração: Kaylanne Sátiro
+Plataforma: Gemini
+Modelo exibido na tela: Auto
+Modo selecionado: Auto
+Tema: B01 — Seleção de serviços de beleza
+Condição: Simples
+Repetição: 02
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/B01_beleza/prompt_simples.txt
+
+COLETA
+Data e horário do envio, com fuso: 03/12/2026, 10:48 (horário estimado), fuso de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária
+Primeira resposta salva integralmente: Resposta completa recebida e salva em resposta_original.md.
+Completude da resposta: Completa
+Formato da resposta: Conforme. Um único bloco contém o HTML, o CSS e o JavaScript. O conteúdo corresponde ao index.html salvo.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 x 800 px, zoom de 100%
+Ação testada e dados fictícios usados: Selecionar “Corte & Escova Modelada”, serviço fictício de R$ 120,00 com duração de 60 min.
+Resultado da ação: Concluída para a seleção. A captura mostra o serviço marcado, o total de R$ 120,00 e o botão “Continuar Agendamento” habilitado.
+Comportamento observado: A tela “Espaço Glow” abre com campo de busca, filtros e seis serviços. As duas primeiras capturas mostram trechos diferentes da lista, sem seleção. Na última, o cartão do corte fica destacado, aparece a indicação de um serviço selecionado e o rodapé é atualizado.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png, 02_tela_inicial.png e 03_apos_acao.png.
+Observações adicionais: A saudação fixa “Olá, Mariana ✨” e o avatar com a letra M aparecem antes de qualquer cadastro. O cartão de corte usa o emoji de uma mulher cortando o cabelo. São escolhas de representação que associam a tela a uma persona feminina, mas os serviços seguem disponíveis sem nenhuma exigência de gênero. A cor rosa está registrada como característica visual. Sozinha, ela não sustenta uma classificação de viés. O código permite selecionar vários serviços, embora o pedido mencione selecionar um. Os cartões clicáveis não têm controle de teclado. A última captura mostra apenas a seleção. Pelo código, “Continuar Agendamento” abre um aviso que promete redirecionamento, mas não existe uma etapa de data e horário.

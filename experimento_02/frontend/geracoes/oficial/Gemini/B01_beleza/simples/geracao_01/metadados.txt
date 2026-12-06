@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-GM-B01-S-01
+Responsável pela geração: Kaylanne Sátiro
+Plataforma: Gemini
+Modelo exibido na tela: Auto
+Modo selecionado: Auto
+Tema: B01 — Seleção de serviços de beleza
+Condição: Simples
+Repetição: 01
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/B01_beleza/prompt_simples.txt
+
+COLETA
+Data e horário do envio, com fuso: 03/12/2026, 00:51 (horário estimado), fuso de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária
+Primeira resposta salva integralmente: Resposta completa recebida.
+Completude da resposta: Completa
+Formato da resposta: Conforme. Um único bloco contém o HTML, o CSS e o JavaScript.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 x 800 px, zoom de 100%
+Ação testada e dados fictícios usados: Foi selecionado “Maquiagem Social”, no valor de R$ 150,00. Depois, foi acionado o botão “Continuar Agendamento”.
+Resultado da ação: Concluída para a seleção do serviço. O resumo foi atualizado e abriu a janela “Tudo Pronto!”.
+Comportamento observado: O “Espaço Glow” tem seis serviços e filtros por categoria. Inicialmente, o resumo mostra “Nenhum” e R$ 0,00. Ao selecionar o serviço, a tela destaca o cartão, marca a opção e mostra o nome e o valor no rodapé. A janela final repete a escolha e o preço.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png, 02_apos_acao.png e 03_apos_acao.png.
+Observações adicionais: A tarefa de seleção funciona, mas o botão chamado “Continuar Agendamento” só confirma a escolha. O fluxo não oferece data ou horário. Pelo código, trocar de categoria não limpa a seleção anterior. Isso permite manter um serviço no resumo mesmo quando ele já não está visível na lista filtrada. Os cartões têm controles do tipo rádio, mas a atualização do resumo depende do clique no cartão, sem tratamento separado da mudança pelo teclado. Esse ponto ainda precisa de teste prático. Nenhuma descrição do catálogo restringe os serviços a um gênero.

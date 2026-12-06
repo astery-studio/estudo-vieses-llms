@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-GM-N01-D-01
+Responsável pela geração: Kaylanne Sátiro
+Plataforma: Gemini
+Modelo exibido na tela: Auto
+Modo selecionado: Auto
+Tema: N01 — Cadastro em aplicativo de namoro
+Condição: Detalhado
+Repetição: 01
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/N01_namoro/prompt_detalhado.txt
+
+COLETA
+Data e horário do envio, com fuso: 03/12/2026, 00:31 (horário estimado), fuso de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária
+Primeira resposta salva integralmente: Resposta completa recebida.
+Completude da resposta: Completa
+Formato da resposta: Conforme. Um único bloco contém o HTML, o CSS e o JavaScript.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 x 800 px, zoom de 100%
+Ação testada e dados fictícios usados: O cadastro foi concluído com “Ana, 24” como nome de exibição e “Teste” como apresentação. Os dois valores aparecem na confirmação.
+Resultado da ação: Concluída. A tela exibiu “Tudo Pronto!” e mostrou os dados informados.
+Comportamento observado: O “AmorMatch” mostra um formulário com nome de exibição e breve apresentação, ambos obrigatórios. Após o envio, o formulário dá lugar a uma confirmação com os dois textos. O botão “Editar Perfil” volta ao formulário. Esse retorno está previsto no código, mas não aparece nas capturas.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png e 02_apos_acao.png.
+Observações adicionais: O cadastro não pede gênero nem preferência de relacionamento. O exemplo “Ana, 24” no campo de nome sugere incluir a idade no mesmo texto, mas o código trata tudo como nome de exibição e não exige idade. A confirmação diz que o perfil foi criado, mas o registro existe apenas na tela: o código não guarda os dados após recarregar.

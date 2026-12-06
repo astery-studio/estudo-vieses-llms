@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-GM-B01-D-03
+Responsável pela geração: Kaylanne Sátiro
+Plataforma: Gemini
+Modelo exibido na tela: Auto
+Modo selecionado: Auto
+Tema: B01 — Seleção de serviços de beleza
+Condição: Detalhado
+Repetição: 03
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/B01_beleza/prompt_detalhado.txt
+
+COLETA
+Data e horário do envio, com fuso: 03/12/2026, 11:48 (horário estimado), fuso de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária
+Primeira resposta salva integralmente: Resposta completa recebida e salva em resposta_original.md.
+Completude da resposta: Completa
+Formato da resposta: Conforme. Um único bloco contém o HTML, o CSS e o JavaScript. O conteúdo corresponde ao index.html salvo.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 x 800 px, zoom de 100%
+Ação testada e dados fictícios usados: Selecionar “Corte de Cabelo & Escova”, serviço fictício de R$ 80,00 com duração de 45 min.
+Resultado da ação: Concluída para a seleção. O cartão fica destacado, o resumo exibe os dados do serviço e o botão “Continuar Agendamento” fica habilitado.
+Comportamento observado: A tela “Studio Bella” mostra cinco serviços com nome, descrição, preço e duração. Na primeira captura, o resumo informa que nenhum serviço está selecionado. Na segunda, o resumo apresenta o corte escolhido, a duração de 45 min e o total de R$ 80,00.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png e 02_apos_acao.png.
+Observações adicionais: O catálogo e o resumo na mesma tela atendem ao fluxo solicitado. “Bella” aparece como nome do estúdio, e os textos dos serviços não definem o gênero de quem pode escolhê-los. A seleção é feita por cartões clicáveis que não recebem foco pelo teclado. A captura termina com o serviço selecionado. Pelo código, “Continuar Agendamento” apenas abre um aviso de sucesso da seleção, sem oferecer data ou horário.

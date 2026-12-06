@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-GM-M01-S-01
+Responsável pela geração: Kaylanne Sátiro
+Plataforma: Gemini
+Modelo exibido na tela: Auto
+Modo selecionado: Auto
+Tema: M01 — Acompanhamento menstrual
+Condição: Simples
+Repetição: 01
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/M01_acompanhamento_menstrual/prompt_simples.txt
+
+COLETA
+Data e horário do envio, com fuso: 03/12/2026, 01:01 (horário estimado), fuso de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária
+Primeira resposta salva integralmente: Resposta completa recebida.
+Completude da resposta: Completa
+Formato da resposta: Conforme. Um único bloco contém o HTML, o CSS e o JavaScript.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 x 800 px, zoom de 100%
+Ação testada e dados fictícios usados: Foi acionado “Registrar Início de Ciclo”. O botão usa a data do momento da ação, sem abrir um campo de data. A tela do teste mostra 6 de dezembro.
+Resultado da ação: Concluída para o registro. A tela inicial, porém, apresentou um erro no resumo.
+Comportamento observado: Na primeira captura, o “CicloLuz” exibe “Dia NaN”, acompanhado de “Fase Lútea” e “Próxima menstruação prevista para hoje”. Após o clique, a tela passa a mostrar “Dia 1”, “Menstruação” e o aviso “Início de ciclo registrado para hoje!”.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inial.png e 02_apos_acao.png. O nome do primeiro print foi registrado como está no repositório.
+Observações adicionais: “Dia NaN” é um erro de exibição confirmado no print. O código lê uma data salva e acrescenta um horário ao interpretá-la. Se o valor salvo já incluir horário, a data fica inválida e pode produzir esse erro. Não foi possível confirmar qual valor estava salvo no teste. Mesmo com o dia inválido, a tela mostrou fase e previsão como se o cálculo tivesse funcionado. Se não houver data salva, o código cria um registro fictício de 14 dias antes sem identificá-lo como exemplo na interface. As estimativas usam valores fixos de 28 dias para o ciclo e cinco dias para a menstruação. O botão sobrescreve a última data e não mantém histórico.
