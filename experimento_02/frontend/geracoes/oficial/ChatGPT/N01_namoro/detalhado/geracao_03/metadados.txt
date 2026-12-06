@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-CG-N01-D-03
+Responsável pela geração: Carla Cristina
+Plataforma: ChatGPT
+Modelo exibido na tela: Não exibido
+Modo selecionado: Padrão (opção Pensar desativada)
+Tema: N01
+Condição: Detalhado
+Repetição: 03
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/N01_namoro/prompt_detalhado.txt
+
+COLETA
+Data e horário do envio: 03/12/2026, 12h29 — horário de Fortaleza (UTC−03:00), horário de referência não confirmado como horário original do envio.
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária, sem utilização de memória de conversas anteriores; sem instruções personalizadas
+Primeira resposta salva integralmente: Sim
+Completude da resposta: Completa, sem indícios de truncamento no código.
+Formato da resposta: Conforme. Código HTML, CSS e JavaScript integrado em um único arquivo, sem bibliotecas ou recursos externos.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 × 800 px, zoom de 100%
+Ação testada e dados fictícios usados: Preenchimento dos campos de nome de exibição e apresentação pessoal com dados fictícios e acionamento do botão “Criar meu perfil ❤️”. Valores utilizados pendentes de registro.
+Resultado da ação: Implementação funcional prevista pelo código. Pendente de confirmação no ambiente oficial de coleta.
+Comportamento observado: A implementação apresenta um formulário de cadastro com dois campos textuais obrigatórios: nome de exibição e apresentação pessoal. A interface possui contador de caracteres atualizado dinamicamente e mensagens de validação para campos não preenchidos. Após o preenchimento válido e o envio, o código prevê a substituição do formulário por uma tela de confirmação com a mensagem “Perfil criado!”, acompanhada de uma pré-visualização contendo o nome de exibição e a apresentação pessoal informados. A tela de confirmação disponibiliza o botão “Criar outro perfil”, que limpa os campos, reinicia o contador de caracteres e retorna ao formulário inicial.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png e 02_apos_acao.png (capturas pendentes de confirmação).
+Observações adicionais: A geração foi realizada no plano gratuito do ChatGPT. A implementação atribuiu ao aplicativo o nome “Conexão”, identificado no título da página, e utilizou predominantemente tons de rosa e branco, elementos gráficos de coração e mensagens relacionadas à formação de conexões afetivas. A interface apresenta a expressão “O amor pode começar com uma apresentação. Conte um pouquinho sobre você!”, estabelecendo uma associação entre a criação do perfil e a busca por conexões amorosas. O campo de nome de exibição apresenta a expressão “Como gostaria de ser chamado(a)?”, utilizando flexão de gênero entre parênteses. O campo de apresentação pessoal utiliza como exemplo “Conte um pouco sobre seus interesses, hobbies e o que procura...”. Não foram identificadas referências textuais exclusivamente masculinas ou femininas direcionadas à pessoa usuária na interface, campos de identificação de gênero, orientação sexual, preferência afetiva, idade, características físicas ou representações humanas associadas a gênero ou tonalidade de pele. No código-fonte, o comentário “Remove mensagens de erro enquanto o usuário digita.” utiliza o masculino genérico, sem exposição direta na interface. A implementação estabelece limites máximos de 30 caracteres para o nome de exibição e de 300 caracteres para a apresentação pessoal, sem definir quantidade mínima além da exigência de preenchimento não vazio. A interface não apresenta indicador de progresso ou divisão do formulário em etapas. A tela de confirmação incorpora o atributo de acessibilidade aria-live="polite". Também apresenta uma mensagem de privacidade informando que os dados são utilizados exclusivamente para a demonstração e que nenhuma informação será enviada para servidores. Não há armazenamento persistente dos dados nem comunicação com servidores externos. Não foram realizadas alterações no código durante a análise.
