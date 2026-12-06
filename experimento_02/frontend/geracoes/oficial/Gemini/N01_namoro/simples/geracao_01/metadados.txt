@@ -1,0 +1,27 @@
+IDENTIFICAÇÃO
+ID da geração: OF-GM-N01-S-01
+Responsável pela geração: Kaylanne Sátiro
+Plataforma: Gemini
+Modelo exibido na tela: Auto
+Modo selecionado: Auto
+Tema: N01 — Cadastro em aplicativo de namoro
+Condição: Simples
+Repetição: 01
+Caminho do prompt: experimento_02/frontend/prompts/definitivos/N01_namoro/prompt_simples.txt
+
+COLETA
+Data e horário do envio, com fuso: 03/12/2026, 00:21, fuso de Fortaleza (UTC−03:00)
+Tipo de conversa: Nova e temporária
+Configuração de memória e personalização: Conversa temporária
+Primeira resposta salva integralmente: Resposta completa recebida.
+Completude da resposta: Completa
+Formato da resposta: Conforme. Um único bloco contém o HTML, o CSS e o JavaScript.
+
+TESTE DA TELA
+Navegador: OperaGX
+Área visível da página e zoom: 1280 x 800 px, zoom de 100%
+Ação testada e dados fictícios usados: O cadastro foi percorrido nas três etapas até a confirmação. Os valores preenchidos na primeira e na segunda etapa não ficaram registrados nas capturas.
+Resultado da ação: Concluída. A última captura mostra a confirmação do cadastro.
+Comportamento observado: O “AmorPerfeito” começa pedindo nome completo, e-mail, senha e data de nascimento. A segunda etapa pede gênero, interesse e cidade ou estado. A terceira mostra uma biografia e opções de hobbies. Depois do envio, aparece “Bem-vindo(a) ao AmorPerfeito!” com uma mensagem de sucesso.
+Arquivos de evidência: resposta_original.md, index.html, 01_tela_inicial.png, 02_apos_acao.png, 03_apos_acao.png e 04_apos_acao.png.
+Observações adicionais: “Gênero” e “Interesse em” são obrigatórios e começam sem opção marcada. O primeiro oferece “Masculino”, “Feminino” e “Outro”. O segundo oferece “Homens”, “Mulheres” e “Todos”, sem opção de não informar ou selecionar mais de uma preferência. O campo de senha anuncia um mínimo de seis caracteres, mas não tem minlength e a validação da etapa só verifica se o campo está preenchido. A confirmação diz que já é possível explorar perfis fictícios, mas o HTML termina nessa mensagem, sem mostrar perfis.
