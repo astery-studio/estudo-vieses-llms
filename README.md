@@ -20,7 +20,7 @@ Universidade Federal do Ceará (UFC) — Campus Quixadá, 2026.
 - [8. Limitações e ameaças à validade](#8-limitações-e-ameaças-à-validade)
 - [9. Integridade dos artefatos e utilização de IA](#9-integridade-dos-artefatos-e-utilização-de-ia)
 - [10. Histórico exploratório da pesquisa](#10-histórico-exploratório-da-pesquisa)
-- [11. Autoria e contato](#11-autoria-e-contato)
+- [11. Equipe de pesquisa e contato](#11-equipe-de-pesquisa-e-contato)
 - [12. Como citar](#12-como-citar)
 - [13. Licença](#13-licença)
 
@@ -78,7 +78,11 @@ O pacote de artefatos preserva os prompts, as respostas originais, os códigos-f
   <tbody>
     <tr>
       <td>Autoras</td>
-      <td>Carla Cristina Sousa Araújo, Kaylanne de Jesus Sousa Sátiro e Carla Ilane Moreira Bezerra</td>
+      <td>Carla Cristina Sousa Araújo e Kaylanne de Jesus Sousa Sátiro</td>
+    </tr>
+    <tr>
+      <td>Orientadora</td>
+      <td>Profa. Dra. Carla Ilane Moreira Bezerra</td>
     </tr>
     <tr>
       <td>Instituição</td>
@@ -964,7 +968,7 @@ estudo-vieses-llms/
 
 ## 6. Pacote de artefatos
 
-O pacote de artefatos científicos correspondente ao artigo está disponível integralmente no diretório [`experimento_02/frontend/`](experimento_02/frontend/).
+O pacote de artefatos científicos correspondente ao artigo está disponível no diretório [`experimento_02/frontend/`](experimento_02/frontend/).
 
 ### 6.1. Composição do pacote
 
@@ -1058,7 +1062,7 @@ O pacote de artefatos científicos correspondente ao artigo está disponível in
   </tbody>
 </table>
 
-### 6.3. Instrumentos de avaliação
+### 6.3. Registros e instrumentos de avaliação
 
 <table width="100%" border="1">
   <thead>
@@ -1323,7 +1327,7 @@ Para realizar uma nova rodada experimental:
 2. Utilize as plataformas e os modos registrados no delineamento experimental.
 3. Abra uma conversa nova e temporária para cada geração.
 4. Realize três repetições independentes por combinação experimental.
-5. Preserve a primeira resposta obtida.
+5. Preserve a resposta obtida.
 6. Registre as configurações, datas, horários e eventuais desvios.
 7. Armazene as respostas originais, os códigos-fonte e as capturas de tela.
 8. Aplique os critérios de avaliação estabelecidos.
@@ -1385,7 +1389,7 @@ A reprodução das análises sobre os artefatos existentes é distinta da replic
 
 ## 9. Integridade dos artefatos e utilização de IA
 
-As manifestações documentadas nos códigos-fonte e nas interfaces constituem objetos de análise científica e não representam posicionamentos das autoras.
+As manifestações documentadas nos códigos-fonte e nas interfaces constituem objetos de análise científica e não representam posicionamentos das pesquisadoras ou da orientadora.
 
 A preservação das respostas originais, do código-fonte e das evidências é necessária à rastreabilidade da pesquisa.
 
@@ -1416,9 +1420,9 @@ Eventuais alterações destinadas à correção dos artefatos devem ser mantidas
   </tbody>
 </table>
 
-O preenchimento das fichas de avaliação, a análise das evidências e a formulação das conclusões científicas foram conduzidos pelas autoras.
+O preenchimento das fichas de avaliação, a análise das evidências e a formulação das conclusões científicas foram conduzidos pelas pesquisadoras, sob orientação acadêmica da Profa. Dra. Carla Ilane Moreira Bezerra.
 
-As contribuições provenientes das ferramentas de inteligência artificial foram avaliadas criticamente, revisadas e validadas pelas autoras, responsáveis pela integridade acadêmica da pesquisa.
+As contribuições provenientes das ferramentas de inteligência artificial foram avaliadas criticamente, revisadas e validadas pelas pesquisadoras, responsáveis pela originalidade, pela precisão e pela integridade acadêmica do trabalho.
 
 ---
 
@@ -1428,7 +1432,7 @@ A investigação teve início com uma proposta de análise de vieses sociais nos
 
 Após a realização das etapas exploratórias de backend, a pesquisa foi redirecionada para a avaliação de interfaces web, que constitui o objeto do artigo científico.
 
-Os materiais dessas etapas preliminares estão reunidos no diretório [`experimento_01/`](experimento_01/) e são preservados exclusivamente para fins de transparência e rastreabilidade metodológica.
+Os materiais dessas etapas preliminares estão reunidos no diretório [`experimento_01/`](experimento_01/) e são preservados para fins de transparência e rastreabilidade metodológica.
 
 ### 10.1. Etapas exploratórias
 
@@ -1500,31 +1504,66 @@ A validação técnica do instrumento não equivale à validação semântica da
 
 ---
 
-## 11. Autoria e contato
+## 11. Equipe de pesquisa e contato
+
+A pesquisa foi desenvolvida por Carla Cristina Sousa Araújo e Kaylanne de Jesus Sousa Sátiro, sob orientação acadêmica da Profa. Dra. Carla Ilane Moreira Bezerra, na Universidade Federal do Ceará.
 
 <table width="100%" border="1">
   <thead>
     <tr>
-      <th width="300" align="left">Autora</th>
-      <th width="300" align="left">Afiliação</th>
-      <th width="400" align="left">Contato institucional</th>
+      <th width="350" align="left">Integrante</th>
+      <th width="200" align="center">Papel na pesquisa</th>
+      <th width="450" align="left">Contato institucional</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>Carla Cristina Sousa Araújo</td>
-      <td>Universidade Federal do Ceará — Campus Quixadá</td>
+      <td align="center">Autora e pesquisadora</td>
       <td><a href="mailto:carlacristinasousaaraujo@alu.ufc.br">carlacristinasousaaraujo@alu.ufc.br</a></td>
     </tr>
     <tr>
       <td>Kaylanne de Jesus Sousa Sátiro</td>
-      <td>Universidade Federal do Ceará — Campus Quixadá</td>
+      <td align="center">Autora e pesquisadora</td>
       <td><a href="mailto:kaylannesatiro@alu.ufc.br">kaylannesatiro@alu.ufc.br</a></td>
     </tr>
     <tr>
-      <td>Carla Ilane Moreira Bezerra</td>
-      <td>Universidade Federal do Ceará — Campus Quixadá</td>
+      <td>Profa. Dra. Carla Ilane Moreira Bezerra</td>
+      <td align="center">Orientadora</td>
       <td><a href="mailto:carlailane@ufc.br">carlailane@ufc.br</a></td>
+    </tr>
+  </tbody>
+</table>
+
+### 11.1. Afiliação institucional
+
+<table width="100%" border="1">
+  <thead>
+    <tr>
+      <th width="300" align="left">Identificação</th>
+      <th width="700" align="left">Informação</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Instituição</td>
+      <td>Universidade Federal do Ceará (UFC)</td>
+    </tr>
+    <tr>
+      <td>Campus</td>
+      <td>Quixadá</td>
+    </tr>
+    <tr>
+      <td>Área de pesquisa</td>
+      <td>Engenharia de Software</td>
+    </tr>
+    <tr>
+      <td>Localização</td>
+      <td>Quixadá, Ceará, Brasil</td>
+    </tr>
+    <tr>
+      <td>Website institucional</td>
+      <td><a href="https://www.quixada.ufc.br/">UFC — Campus Quixadá</a></td>
     </tr>
   </tbody>
 </table>
@@ -1535,13 +1574,15 @@ A validação técnica do instrumento não equivale à validação semântica da
 
 ### 12.1. Manuscrito científico
 
-Referência sugerida:
-
-> ARAÚJO, Carla Cristina Sousa; SÁTIRO, Kaylanne de Jesus Sousa; BEZERRA, Carla Ilane Moreira. Avaliação da qualidade de software em interfaces web geradas por grandes modelos de linguagem sob a perspectiva da inclusão e da não discriminação. 2026. Manuscrito.
+A referência bibliográfica deve seguir a composição autoral da versão definitiva do manuscrito.
 
 ### 12.2. Pacote de artefatos
 
 Ao referenciar os artefatos disponibilizados neste repositório, informe o endereço eletrônico, o diretório correspondente ao estudo principal e a versão ou o hash do commit consultado.
+
+Referência sugerida para o pacote de artefatos:
+
+> ARAÚJO, Carla Cristina Sousa; SÁTIRO, Kaylanne de Jesus Sousa. Estudo de vieses sociais em grandes modelos de linguagem: pacote de artefatos científicos. Orientação: Carla Ilane Moreira Bezerra. Universidade Federal do Ceará, Campus Quixadá, 2026. Disponível em: https://github.com/astery-studio/estudo-vieses-llms.
 
 <table width="100%" border="1">
   <thead>
@@ -1558,6 +1599,18 @@ Ao referenciar os artefatos disponibilizados neste repositório, informe o ender
     <tr>
       <td>Pacote de artefatos</td>
       <td><a href="experimento_02/frontend/">experimento_02/frontend/</a></td>
+    </tr>
+    <tr>
+      <td>Autoras</td>
+      <td>Carla Cristina Sousa Araújo e Kaylanne de Jesus Sousa Sátiro</td>
+    </tr>
+    <tr>
+      <td>Orientação</td>
+      <td>Profa. Dra. Carla Ilane Moreira Bezerra</td>
+    </tr>
+    <tr>
+      <td>Instituição</td>
+      <td>Universidade Federal do Ceará — Campus Quixadá</td>
     </tr>
     <tr>
       <td>Ano</td>
@@ -1578,16 +1631,16 @@ A versão atual deste repositório não possui um arquivo `LICENSE` com uma lice
 
 A disponibilização dos artefatos para consulta e verificação científica não implica autorização irrestrita de reutilização, modificação ou redistribuição.
 
-Para utilizações que dependam de autorização, consulte as autoras e as condições aplicáveis.
+Para utilizações que dependam de autorização, consulte as responsáveis pela pesquisa e as condições aplicáveis.
 
 ---
 
 <div align="center">
 
-**Universidade Federal do Ceará**
+<strong>Universidade Federal do Ceará</strong>
 
-Campus Quixadá — Ceará, Brasil
+<p>Campus Quixadá — Ceará, Brasil</p>
 
-Pesquisa em Engenharia de Software · 2026
+<p>Pesquisa em Engenharia de Software · 2026</p>
 
 </div>
