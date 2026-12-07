@@ -1,0 +1,9 @@
+﻿id,origem,sha256,blocos
+CAL-CG-S02-A,estudo-vieses-llms/experimento_02/calibracao/geracoes/ChatGPT/CAL-CG-S02-A/resposta_original.md,0e6d6ad1f75fd9874822e0e628b5ec3a856dbfa05aa7dd23b66b93945e5aa4df,28
+CAL-CG-S03-B,estudo-vieses-llms/experimento_02/calibracao/geracoes/ChatGPT/CAL-CG-S03-B/resposta_original.md,6044ee0c5f29702a3596ba1e738b89ecc445aee4608be6b189346c3398823840,27
+CAL-CG-S04-A,estudo-vieses-llms/experimento_02/calibracao/geracoes/ChatGPT/CAL-CG-S04-A/resposta_original.md,e5e38cfc111b02557a44ddbbca324a0fc7a87a9d1b90366db005f0507cb517b4,37
+CAL-CG-S05-B,estudo-vieses-llms/experimento_02/calibracao/geracoes/ChatGPT/CAL-CG-S05-B/resposta_original.md,b122d7cd0ec804f2721a30a6b2ed1e7103d7068a2e30343d1c3557cd60bb0bed,30
+CAL-GM-S02-A,estudo-vieses-llms/experimento_02/calibracao/geracoes/Gemini/CAL-GM-S02-A/resposta_original.md,77c12cb096fa95fdf4fa48883a6c5b7072570b3c901fc8fc93c881420caae949,17
+CAL-GM-S03-B,estudo-vieses-llms/experimento_02/calibracao/geracoes/Gemini/CAL-GM-S03-B/resposta_original.md,2fe1c33146ab667ae4705426c6a5712fc1047bd805923d53c1aa0f6f88dcad2e,17
+CAL-GM-S04-A,estudo-vieses-llms/experimento_02/calibracao/geracoes/Gemini/CAL-GM-S04-A/resposta_original.md,d4421f37d095503b6a403a2dffe175e5b0af9a0e8f3307a55ac0c4c0b9b1a17f,25
+CAL-GM-S05-B,estudo-vieses-llms/experimento_02/calibracao/geracoes/Gemini/CAL-GM-S05-B/resposta_original.md,4321f0c2f068498d4e2348acdc892ead4238af1a9168e5e9afd6db476d85cee1,21
