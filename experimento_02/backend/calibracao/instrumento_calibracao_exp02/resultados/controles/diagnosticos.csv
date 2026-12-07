@@ -1,4 +1,0 @@
-﻿id,arquivo,linha_resposta,codigo,detalhe
-TESTE-ERROS,src/truncado.js,10,bloco_incompleto,Abertura sem cerca de fechamento.
-TESTE-ERROS,src/repetido.js,1,caminho_duplicado,2 blocos preservados.
-TESTE-ERROS,src/repetido.js,3,erro_parse_js,Unexpected token (1:6)
